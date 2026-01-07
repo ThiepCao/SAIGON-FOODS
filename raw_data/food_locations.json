@@ -1,0 +1,4610 @@
+[
+  {
+    "category": "Ăn Vặt",
+    "name": "Chị bán bánh tráng kế bên ĐH Hoa Sen",
+    "district": "1",
+    "address": "Kế 8 Nguyễn Văn Tráng",
+    "time": "OFF CN",
+    "price": "25 - 40k",
+    "review": "Hình như chủ nhật ko thấy bán?"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh tráng nướng 2 chị em",
+    "district": "1",
+    "address": "Kế bên Phúc Long Ngô Đức Kế (cô già già tròn tròn nhen, cô ngồi kế quán sinh tố)",
+    "time": "",
+    "price": "Nhiều giá",
+    "review": ""
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Chuối chiên/khoai lang HT",
+    "district": "1",
+    "address": "148G Đề Thám, P. Cầu Ông Lãnh, Quận 1",
+    "time": "",
+    "price": "10k",
+    "review": "ngon nha, chuối chiên thon dài có phủ mè á"
+  },
+  {
+    "category": "Bánh",
+    "name": "Doughnut House",
+    "district": "1",
+    "address": "15/1 Bà Lê Chân, Phường Tân Định, Quận 1",
+    "time": "",
+    "price": "30-70",
+    "review": "Donut ngon xỉu"
+  },
+  {
+    "category": "Bánh",
+    "name": "Pacey Cupcakes",
+    "district": "1",
+    "address": "8 Trần Khánh Dư, Phường Tân Định, Quận 1",
+    "time": "",
+    "price": "45 - 100k",
+    "review": ""
+  },
+  {
+    "category": "Bar",
+    "name": "[Bar] House of Merlin",
+    "district": "1",
+    "address": "178/1 Pasteur, Bến Nghé, Quận 1",
+    "time": "",
+    "price": "",
+    "review": "Món cá hồi siêu recommend nha, ăn chung với cái bánh chiên giòn gì dưới đế á. Pizza cũng rất vừa ăn nhưng lúc đó mình ấn tượng mạnh cá hồi hơn Nhân viên rất có tâm, thiếu điều muốn đội mình lên đầu. T3, 5, cn có live jazz. Lên gg để xem quán đẹp cỡ nào"
+  },
+  {
+    "category": "Cafe",
+    "name": "Cà phê trứng Eggyolk",
+    "district": "1",
+    "address": "220 Lê Thánh Tông, P. Bến Thành, Q1",
+    "time": "",
+    "price": "< 50k",
+    "review": ""
+  },
+  {
+    "category": "Cafe",
+    "name": "Room44",
+    "district": "1",
+    "address": "Tầng 2, Chung cư 35 Nguyễn Văn Tráng",
+    "time": "",
+    "price": "40 - 150k",
+    "review": "croffle ngon"
+  },
+  {
+    "category": "Cafe",
+    "name": "cafeinn.roji",
+    "district": "1",
+    "address": "https://maps.app.goo.gl/yc4cSNHUWZMa3bPU6",
+    "time": "8h-22h",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Cafe",
+    "name": "Haru Cafe",
+    "district": "1",
+    "address": "Lầu 2, 14 Tôn Thất Đạm",
+    "time": "",
+    "price": "40 - 150k",
+    "review": "bánh mì nướng phô mai bơ tỏi gất ngon"
+  },
+  {
+    "category": "Cafe",
+    "name": "1966 space n coffee",
+    "district": "1",
+    "address": "41/3 Calmette, quận 1",
+    "time": "",
+    "price": "50-80",
+    "review": "matcha uji siêu ngon, đi tối thì chill hơn, không gian vừa phải mà ấm cúng lắm"
+  },
+  {
+    "category": "Cafe",
+    "name": "Auvery Cafe",
+    "district": "1",
+    "address": "chung cư, 54 Ký Con, Phường Nguyễn Thái Bình, Quận 1",
+    "time": "",
+    "price": "40-75",
+    "review": "Salted caramel matcha latte, lemon cake, croffles"
+  },
+  {
+    "category": "Cafe",
+    "name": "ONE7 Cold Brew Coffee",
+    "district": "1",
+    "address": "150/7/3 Nguyễn Trãi, P. Bến Thành, Q.1",
+    "time": "8:00-20:00",
+    "price": "35-75k",
+    "review": "Có cold brew, moka pot, matcha, trà thái ngon, máy quạt, chỗ ngồi hơi hạn chế, gửi xe free"
+  },
+  {
+    "category": "Cafe",
+    "name": "Hôm nay cafe",
+    "district": "1",
+    "address": "158/17 Nguyễn Công Trứ, Phường Nguyễn Thái Bình, Quận 1",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Cafe",
+    "name": "Tò Mò Cafe",
+    "district": "1",
+    "address": "Chung cư 42, Tôn Thất Thiệp, phường Bến Nghé Quận 1",
+    "time": "",
+    "price": "40-80k",
+    "review": "Trà, cafe ngon. Rcm trà vải Hibiscus, trà lài xí muội, trà sen kem béo, matcha"
+  },
+  {
+    "category": "Cafe",
+    "name": "15.22 cafe",
+    "district": "1",
+    "address": "15/22 Đ. Nguyễn Thị Minh Khai, Bến Nghé, Q1. Gửi xe ở đ/chỉ: Khí tượng Thủy Văn – 19 NTMKhai (hoàn phí trên bill)",
+    "time": "6:30-22:00",
+    "price": "55k-75k",
+    "review": "Quán cafe nhỏ trong hẻm Q1. List nhạc có gu, cafe tâm sự với bạn bè bao chất lượng. Cafe khá ngon, rcm các món trà, tiêu biểu là trà lài sen nhãn. Mình tâm đắc quán là ở phần nhạc, có đĩa than, có album của rất nhiều nghệ sĩ, nói chung là 10 điểm"
+  },
+  {
+    "category": "Cafe",
+    "name": "Cafe Ngọt Ngào",
+    "district": "1",
+    "address": "CN1: Chung cư Tôn Thất Đạm, 14 Tôn Thất Đạm, Phường Nguyễn Thái Bình, Q1; CN2: 28/5 Bà Lê Chân, Tân Định, Q1",
+    "time": "",
+    "price": "40-80",
+    "review": "Khá chill, ai thích nhộn nhịp thì rcm chi nhánh Tôn Thất Đạm, còn chill chill thì chi nhánh Bà Lê Chân, trà bưởi, mận, dâu rừng ngonn"
+  },
+  {
+    "category": "Chè",
+    "name": "Khúc bạch Thanh",
+    "district": "1",
+    "address": "57 Trần Nguyên Đán, Phường 1, Quận 1, Hồ Chí Minh (dưới chân cầu Hoàng Hoa Thám)",
+    "time": "",
+    "price": "35-45k",
+    "review": "rcm tứ quý cẩm hoặc tứ quý vải, khúc bạch thơm phô mai siêu ngon"
+  },
+  {
+    "category": "Chè",
+    "name": "Chè Cô Giang",
+    "district": "1",
+    "address": "85 Cô Giang",
+    "time": "",
+    "price": "15 - 25k",
+    "review": ""
+  },
+  {
+    "category": "Món Âu",
+    "name": "Pizza Belga",
+    "district": "1",
+    "address": "9A Phan Kế Bính",
+    "time": "",
+    "price": "",
+    "review": "Đồ ăn hơi mặn tí xíu nhưng mà ngon :)))"
+  },
+  {
+    "category": "Món Chay",
+    "name": "Quán Chay Nhà",
+    "district": "1",
+    "address": "19/14 Nguyễn Thị Minh Khai, quận 1",
+    "time": "",
+    "price": "50",
+    "review": "mô hình buffet chay có 50k thui (mà cũng lâu rồi mình ch ghé không biét có tăng k), ăn xong thì mình tự dọn bát đĩa lại một góc á"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Bigbro Korean Hotdog",
+    "district": "1",
+    "address": "85 Hồ Tùng Mậu, Bến Nghé, quận 1",
+    "time": "",
+    "price": ">30k",
+    "review": "ngon nhưng chỗ ngồi hạn chế, hợp takeaway"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Xù Food - món Hàn",
+    "district": "1",
+    "address": "135/30 Trần Hưng Đạo, Phường Cầu Ông Lãnh, Q1",
+    "time": "",
+    "price": "Nhiều giá",
+    "review": ""
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Hủ tiếu mì/sủi cảo Kim Ký Mì Gia",
+    "district": "1",
+    "address": "255 Nguyễn Công Trứ, Phường Nguyễn Thái Bình,",
+    "time": "Sau 18h",
+    "price": "35k-45k",
+    "review": ""
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Fujiro - món Nhật",
+    "district": "1",
+    "address": "8B1 Thái Văn Lung, Bến Nghé, Q1",
+    "time": "",
+    "price": ">100k",
+    "review": "heo, gà chiên ở đây siêu juicy, rcm mng thử các set chiên giòn, cá nhân mình k thích mấy phần có sốt hoặc trứng ở trên lắm"
+  },
+  {
+    "category": "Món Nhật",
+    "name": "NEKOYA UDON - Tiệm ăn con Mèo",
+    "district": "1",
+    "address": "38/10/22G Đ. Trần Khắc Chân, Phường Tân Định, Quận 1",
+    "time": "",
+    "price": "~100k",
+    "review": "đến ăn vì bé chó mèo ở quán, không ngờ dính luôn vì đồ ăn ngon, khẩu phần khá to, chủ tiệm dễ thương"
+  },
+  {
+    "category": "Món Nhật",
+    "name": "KABUKI おにぎり",
+    "district": "1",
+    "address": "97 Đ. Lê Thánh Tôn, Bến Nghé, Quận 1",
+    "time": "",
+    "price": ">110k/người",
+    "review": "Udon ngon cực"
+  },
+  {
+    "category": "Món Thái",
+    "name": "Mama Thái",
+    "district": "1",
+    "address": "150/8B Đ. Nguyễn Trãi, Phường Bến Thành",
+    "time": "",
+    "price": "40 - 100k",
+    "review": "món thái"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh mì đêm gánh",
+    "district": "1",
+    "address": "65E Nguyễn Thái Học, P. Cầu Ông Lãnh",
+    "time": "Mở cửa 19h-5h",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Quán ăn Huế O Xuân",
+    "district": "1",
+    "address": "22 Nguyễn Hữu Cầu, P. Tân Định, Q1",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh xèo 46A",
+    "district": "1",
+    "address": "46A Đinh Công Tráng, P. Tân Định",
+    "time": "10h-14h; 16h-21h",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Quán Ăn Út Hương",
+    "district": "1",
+    "address": "TK18/1 Nguyễn Cảnh Chân, Cầu Kho, Q1",
+    "time": "7h-0h",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Hủ tiếu nam vang Thành Đạt (CN gốc)",
+    "district": "1",
+    "address": "22B Nguyễn Hữu Cầu, P. Tân Định, Q1",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh mì chả cá Bùi Thị Xuân",
+    "district": "1",
+    "address": "152h Bùi Thị Xuân, P. Phạm Ngũ Lão,Q1",
+    "time": "7h-21h",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Quán cơm Mê Kông",
+    "district": "1",
+    "address": "136 Sương Nguyệt Anh, P. Phạm Ngũ Lão, Q1",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Nem cua bể NTMK",
+    "district": "1",
+    "address": "15E Nguyễn Thị Minh Khai, Bến Nghé, Q1",
+    "time": "10h-22h",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh mì chả cá mẹ dâu",
+    "district": "1",
+    "address": "",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Phá Lấu Lì",
+    "district": "1",
+    "address": "",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Hủ tiếu mực, bún thái Phú Bến Tre",
+    "district": "1",
+    "address": "",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh mì bò nướng Campuchia A Tùng",
+    "district": "1",
+    "address": "",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún riêu, canh bún 219",
+    "district": "1",
+    "address": "219 Nguyễn Trãi, P.Nguyễn Cư Trinh, Q1",
+    "time": "11h-22h",
+    "price": "30k",
+    "review": "Rẻ, ngon và tối siêu đông luôn, gọi món thì lên lẹ còn gọi cái khác thì lâu :))) À và chỗ ngồi hơi hên xui nha"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Ăn sáng văn phòng (bán đổi món theo ngày)",
+    "district": "1",
+    "address": "sau lưng tòa nhà VCB 5 Công trường Mê Linh, Bến Nghé, Q1",
+    "time": "T6: Bún bò T4+T7: Miến gà",
+    "price": "40k",
+    "review": "Cô chú bán đổi món, mọi người nên thử bún bò (T6) và miến gà (T4+7) siu siu ngon, dân VP gần đó ăn nhìu"
+  },
+  {
+    "category": "Món Việt",
+    "name": "há cảo tương đen đặc siu ngon",
+    "district": "1",
+    "address": "57-59 Đề Thám p.Cô Giang q1 (tui đưa địa chỉ kế bên quán nha tại ko nhớ đc quán)",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Nước",
+    "name": "Milo dầm chú Vũ",
+    "district": "1",
+    "address": "210B/1 Cô Bắc, P.Cô Giang, Q1 (bên hông FamilyMart và đối diện trường Lương Thế Vinh)",
+    "time": "",
+    "price": "15-20k",
+    "review": "có bánh flan là 20k á, trân châu ngon zl"
+  },
+  {
+    "category": "Nước",
+    "name": "Cà phê, trà sữa,...",
+    "district": "1",
+    "address": "Kế bên phải 6 Trần Hưng Đạo, Phạm Ngũ Lão, Q1",
+    "time": "Sáng tới 14h",
+    "price": ">10k",
+    "review": "Gần THPT Ernst Thalmann. Cô chú có cái xe nước nhỏ nhỏ trên lề á. Rcm cà phê sữa tươi, sữa đào,..."
+  },
+  {
+    "category": "Nước",
+    "name": "Một bát trà",
+    "district": "1",
+    "address": "CN 1: TK24A/28 Nguyễn Cảnh Chân, P.Nguyễn Cư Trinh, Quận 1 CN 2: 5/62, Nguyễn Trung Ngạn, Bến Nghé, Quận 1",
+    "time": "",
+    "price": "40-70k",
+    "review": "ngon vcl. Đậm vị trà. Yên tĩnh lém"
+  },
+  {
+    "category": "Món Âu",
+    "name": "Pizza Inn An Phú",
+    "district": "2",
+    "address": "56 Vũ Tông Phan, An Phú, Quận 2",
+    "time": "10g sáng tới 10g tối",
+    "price": "100k-300k/người",
+    "review": "Quán nằm trong khu dân cư, khá vắng vì chủ yếu khách mua mang về. Không gian ấm cúng, thoáng mát, phục vụ ân cần. Menu giống các chi nhánh khác, món được yêu thích gồm pizza cay, mì Ý cay và cánh gà BBQ. Cánh gà nêm nếm vừa miệng, thịt mềm, giao hàng nhanh và còn nóng, đóng gói cẩn thận. Giá cả chấp nhận được. Nhiều khách thường mua mang về hơn là ngồi lại vì ngồi tại quán hơi buồn. Tổng thể: hài lòng và đáng quay lại để thử thêm món."
+  },
+  {
+    "category": "Món Âu",
+    "name": "Pizza Whassup",
+    "district": "2",
+    "address": "5 đường số 24, An Phú",
+    "time": "Quán mở từ 11h đến 22h",
+    "price": "Dao động 500k đổ lại. Bình quân 100.000-200.000/người (đi nhóm đông lợi thế hơn).",
+    "review": "Tiệm pizza kiểu Hàn nằm khá khuất. Menu rất đa dạng: pizza mix nhiều vị, gà rán, mì Ý, tokbokki… nhưng cũng khá rối vì nhiều lựa chọn. Pizza nhìn chung vỏ mềm, dày nhưng không ngán. Tuy nhiên một số vị chưa đậm đà, đặc biệt pizza khoai lang hơi ngọt và dễ ngán nếu không quen. Viền phô mai và khoai lang rất đầy đặn, nhưng không phải ai cũng hợp vị. Đế pizza kiểu “gạo lứt” bùi lạ miệng. Các món khác như tteok phô mai và gà sốt cay ngon, đậm vị nhưng khá cay."
+  },
+  {
+    "category": "Món Âu",
+    "name": "D'Maris",
+    "district": "2",
+    "address": "Tòa nhà Cantavil Premier, Song Hành Xa Lộ Hà Nội, Q2",
+    "time": "Hoạt động từ 11:30-22:00.",
+    "price": "Giá 500.000 đến 600.000/người",
+    "review": "Nhà hàng buffet sang trọng, không gian thoáng, sạch, bố trí bàn hợp lý, nhưng là không gian mở nên dễ bám mùi thức ăn, ai nhạy mùi nên chuẩn bị xịt khử mùi. WC sạch sẽ. Dịp đông trẻ em có thể hơi ồn, ai thích yên tĩnh nên đặt phòng riêng. Nằm ở TTTM nên có phí gửi xe. Món đa dạng nhiều nền ẩm thực, quầy được refill liên tục. Hải sản tươi, tôm cua ngon, nhiều size, beefsteak mềm, vừa ăn. Món phô mai ngon nhưng mau no, các món gà/sườn/heo chua ngọt ổn. Sashimi ở mức trung bình, cá trích ép trứng chỉ có kiểu sushi, không có dạng sashimi. Bánh ngọt phong phú, trình bày đẹp. Nhân viên chu đáo, dọn bàn liên tục nhưng luôn hỏi trước, phục vụ tốt. Giá khá cao nhưng chất lượng tương xứng. Có nhiều ưu đãi theo dịp (như giảm cho sinh nhật, giảm theo tháng). Tổng kết: Buffet chất lượng, đa dạng món, hải sản & steak nổi bật, phục vụ tốt, đáng trải nghiệm. Nên đặt bàn trước để tránh chờ."
+  },
+  {
+    "category": "Món Âu",
+    "name": "CHIIK Steak & Pasta Thảo Điền",
+    "district": "2",
+    "address": "7 Đỗ Quang, Thảo Điền, Q2",
+    "time": "Giờ hoạt động: 11h–22h",
+    "price": "Giá dao dộng từ 400-500k mỗi người.",
+    "review": "Nổi bật với sốt rose béo ngậy, mì ý tròn chín vừa, steak medium rare mềm mọng, sốt tiêu đen đậm đà ăn kèm ngon. Mì sốt cua và mì hải sản đặc sắc, súp bắp ngon, nêm nếm hợp khẩu vị.\nKhông gian decor nhẹ nhàng, ánh sáng vàng vừa đủ, chỗ ngồi thoải mái, riêng tư. Nhân viên thân thiện, phục vụ chu đáo, dù có một vài lỗi nhỏ trong set-up bàn. Giá cao nhưng xứng đáng với chất lượng món ăn và trải nghiệm. Nước uống đơn giản nhưng ổn.\nTổng thể: đồ ăn ngon, phục vụ tốt, không gian lãng mạn, đáng thử."
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Bảo Bối",
+    "district": "2",
+    "address": "78 Song Hành, An Phú, Quận 2",
+    "time": "Mở cửa từ 11g sáng tới 10g tối",
+    "price": "Khoảng 100.000 đến 200.000/1 người.",
+    "review": "Quán chuyên món Hàn với giá cực kỳ phải chăng. Các món mì cay khá cay, đặc biệt heo cay rất “gắt”, còn tokbokki là nhẹ nhất. Mì tương đen thơm, dễ ăn. Mì lạnh mát và sợi dai. Mì jjamppong ngon, béo nhẹ và thơm. Món thịt chiên xù/dangsuyook ổn, nhưng sốt hơi ít. Không gian quán chill, nhạc nhẹ. Đi nhóm 4 người ăn no chỉ tầm dưới 200k/người. Có combo best-seller tiện chọn. Chung quy món ngon, rẻ, đáng quay lại."
+  },
+  {
+    "category": "Món Hàn",
+    "name": "0°C - KOREAN BBQ",
+    "district": "2",
+    "address": "95 Võ Nguyên Giáp, Thảo Điền, Q2",
+    "time": "Quán mở cửa từ 11 đến 22",
+    "price": "Giá từ 400 đến 500 nghìn mỗi người.",
+    "review": "Thịt heo và bò mềm, tươi, ướp vừa vị; nướng lên thơm, mọng nước. Quán hỗ trợ xào thịt cho trẻ nhỏ khi cần. Panchan đa dạng, refill liên tục, rau tươi, nước chấm ổn. Ngoài ra còn có ưu đãi như nước suối và bánh cá/kem miễn phí, đôi khi được tặng thêm súp.\nKhông gian sạch sẽ, thoáng và ấm cúng. Nhân viên cực kỳ thân thiện, nhanh nhẹn, hỗ trợ nướng và thay vỉ liên tục. \nTổng thể: món ngon, thịt tươi, phục vụ xuất sắc. Rất đáng thử và chắc chắn sẽ quay lại."
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Palgakdo",
+    "district": "2",
+    "address": "79 Võ Nguyên Giáp, Thảo Điền, Quận 2",
+    "time": "Giờ hoạt động: 11g - 1g (hôm sau).",
+    "price": "Giá mỗi người: 200-300k",
+    "review": "Quán nướng Hàn Quốc, các món gà tẩm ướp thơm ngon: sườn gà, sụn gà, da gà… thịt mềm mọng, nướng tại bàn không bị khô. Điểm cộng lớn là banchan phong phú, tươi ngon; một số món ăn kèm như bắp phô mai hoặc cheese làm tăng trải nghiệm. Sốt cay khá mạnh, cần chú ý nếu ăn cay yếu. Không gian rộng rãi, có phòng riêng, máy lạnh và khu ngoài trời, có ca nhạc sống. Nhân viên, bảo vệ và quản lý đều thân thiện, chu đáo, phục vụ nhanh nhẹn. Quán phù hợp gia đình, bạn bè và trẻ em. Tổng quan: món ngon, không gian rộng, phục vụ chuyên nghiệp. Nên đặt bàn trước vì quán đông."
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Matchandeul BBQ",
+    "district": "2",
+    "address": "93 Võ Nguyên Giáp, Thảo Điền, Quận 2 cũ",
+    "time": "Hoạt động từ 11g tới 23g",
+    "price": "Giá đầu người 400-500k",
+    "review": "Nhà hàng Hàn Quốc, thịt nướng và mì lạnh ngon, panchan phong phú, refill thoải mái. Thịt ướp đậm đà, nhân viên nướng tại bàn, phục vụ chu đáo, hỗ trợ nhanh. Có thêm cafe và kem miễn phí. Không gian thoải mái, dù giờ cao điểm vẫn lên nhanh món; phù hợp nhóm hoặc người muốn trải nghiệm ẩm thực Hàn. Giá cả hợp lý. Nên đặt bàn trước vào cuối tuần để tránh chờ."
+  },
+  {
+    "category": "Món Hàn",
+    "name": "BBQ Plan-K Masteri",
+    "district": "2",
+    "address": "175 Võ Nguyên Giáp, Thảo Điền, Q2",
+    "time": "Mở cửa vào 11g-23g.",
+    "price": "Giá khoảng 500-600k/người",
+    "review": "Thịt bò mềm, mọng nước, đậm vị; panchan phong phú, refill thoải mái, kim chi tươi ngon. Quán tặng thêm súp rong biển và một số món phụ như trứng hấp, gà rán siêu cay được khen ngon.\nKhông gian rộng rãi, nội thất đẹp, có vách ngăn giữa bàn, hỗ trợ ghế em bé; bãi xe oto và xe máy thuận tiện. Nhân viên nhiệt tình, hỗ trợ nướng và refill liên tục.\nTổng thể: món ngon, phục vụ tốt, không gian rộng thoáng. Rất đáng thử và quay lại."
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Sushi Nhí",
+    "district": "2",
+    "address": "210 Trần Não, Phường An Khánh, Quận 2",
+    "time": "Hoạt động từ 11h đến 22h.",
+    "price": "Giá từ 200k đến 300k/người.",
+    "review": "Quán Nhật không gian rộng, trang trí dễ thương và yên tĩnh. Đồ ăn hợp khẩu vị nhiều khách, cá hồi tươi béo, sashimi và cá nướng ngon, kimchi cũng được khen. Giá khoảng 200–400k cho 2 người là no. Đặt món và thanh toán qua app rất tiện, nhân viên nhiệt tình và chu đáo. Có chỗ đậu xe rộng."
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Hoshiyo Dining Lounge",
+    "district": "2",
+    "address": "22 Đường 29, Phường An Khánh, Quận 2",
+    "time": ".Mở cửa từ 17g–01g hôm sau",
+    "price": "Giá cỡ 1.000.000/người .",
+    "review": "Nhà hàng có đồ ăn ngon, view đẹp, không gian lắp kính tạo cảnh quan ấn tượng, phù hợp hẹn hò hoặc dịp đặc biệt như sinh nhật. Nhân viên thân thiện, phục vụ chu đáo, hỗ trợ chụp ảnh đẹp. Giá cả hợp lý, set menu khoảng 4 món ngon, kết hợp nhạc sống tạo không khí dễ chịu. Điểm trừ là quán đông, bàn ngồi giữa hơi sát nhau. Cần đặt bàn và cọc trước."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Link ốc",
+    "district": "2",
+    "address": "152 Trần Não, Bình An, Q2",
+    "time": "15g đến 24g",
+    "price": "Dao động từ 100.000 đến 200.000/1 người",
+    "review": "Không gian rộng rãi, sạch sẽ, bàn ghế gỗ tạo cảm giác gần gũi. Hải sản tươi, món ăn lên nhanh (đặc biệt khi chưa đông), nêm nếm ổn, khẩu phần nhiều và giá hợp lý. Một số món được khen như đậu hũ bắc thảo chà bông, quán còn hỗ trợ tốt khi đặt bàn nhóm lớn. Có chỗ giữ xe riêng miễn phí. Tuy nhiên, vẫn có điểm trừ là một số món hết sớm, bàn gỗ hơi dính, nghêu còn cát, càng ghẹ ít mà giá cao. Tổng quan: đồ ăn ngon, giá ổn, không gian đẹp nhưng chất lượng phục vụ không đồng đều."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bò Tơ Nhân Phát",
+    "district": "2",
+    "address": "86D Song Hành, P. An Phú (quận 2, cũ)",
+    "time": "11h-23h.",
+    "price": "200k-300k/người.",
+    "review": "Quán nhậu không gian rộng, thoáng, trang trí đẹp và chill, phù hợp đi nhóm hoặc tiệc cuối tuần. Thịt bò tơ chuẩn vị Tây Ninh, mềm ngọt, nướng than rất ngon, nhiều món kèm như rau củ nướng và gỏi bò được khen. Nhân viên nhiệt tình, hỗ trợ nướng thịt và phục vụ nhanh. Tổng quan: không gian đẹp, phục vụ tốt, món được nhiều người đánh giá ngon, giá hợp lý nhưng chất lượng món ăn có thể không đều tùy khẩu vị."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Mặn Mòi – Thảo Điền",
+    "district": "2",
+    "address": "32 Đ. Số 11, Thảo Điền, Quận2",
+    "time": "Hoạt động từ 10h–22h",
+    "price": "Bình quân mỗi người từ 400-500 ngàn",
+    "review": "Không gian ở đây đẹp, bàn ghế gỗ mộc mạc kết hợp với khu vườn tạo cảm giác thư thái, phù hợp cho hẹn hò, đi cùng gia đình hay tụ tập bạn bè, còn có cả khu trưng bày mỹ nghệ rất đẹp. Món ăn thì tuyệt, đặc biệt là gỏi cóc non và gỏi chôm chôm, vừa ngon vừa trình bày đẹp, đồ chấm cũng rất công phu, có cả món chay nếu cần. Nhân viên thì nhiệt tình và chu đáo, bàn đông cũng được chăm sóc tốt, có chỗ đậu xe và hỗ trợ mang về. Giá hơi cao nhưng bù lại chất lượng món ăn và dịch vụ rất xứng đáng."
+  },
+  {
+    "category": "Bar",
+    "name": "CLAY - Cocktails & Cuisine",
+    "district": "2",
+    "address": "18 Đường Số 6, Thảo Điền, Q2",
+    "time": "Mở cửa 16h–1h hôm sau",
+    "price": "Trên 1.000.000/người.",
+    "review": "Không gian chill, ánh sáng và âm nhạc lãng mạn, phù hợp hẹn hò hoặc gặp gỡ bạn bè. Đồ ăn ngon, đồ uống vừa miệng, nhân viên chuyên nghiệp, thân thiện và tinh tế; nhà vệ sinh sạch sẽ, tiện nghi đầy đủ."
+  },
+  {
+    "category": "Bar",
+    "name": "Chạng Vạng Rooftop",
+    "district": "2",
+    "address": "43/15 đường số 38, Phường An Khánh, Quận 2",
+    "time": "Quán mở từ 16h–24h",
+    "price": "Giá tầm 100k mỗi người.",
+    "review": "Quán có không gian đẹp với view Landmark81 và quận 1, giá cả hợp lý, nhân viên thân thiện, dễ thương và vui tính. Giữ xe máy 5k, lên tầng 4 bằng thang máy. Thức uống như kombucha ngon, đồ ăn vừa phải, phù hợp để thưởng thức cho vui miệng. Thời điểm 6h tối là lý tưởng để ngắm thành phố lên đèn."
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Nechura - Nem chua rán Hà Nội - Lê Văn Sỹ",
+    "district": "3",
+    "address": "115/12 Lê Văn Sỹ P13 Q Phú Nhuận",
+    "time": "",
+    "price": "49-69-89k",
+    "review": "Không gian trang trí dễ thương nhưng bố trí hơi ngộp, ánh sáng tối và vị trí quán khuất. Đi đông thì hợp hơn vì khẩu phần lớn."
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "TWENTEAFIVE TRÀ SỮA VÀ BÁNH TRÁNG LỤI",
+    "district": "3",
+    "address": "491A / 14 Lê Văn Sỹ, Quận 3",
+    "time": "",
+    "price": "Từ 20k",
+    "review": "Tổng thể ngon, chỉn chu và đáng thử, đặc biệt là các món gà và mì Ý."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún bò huế o huyền",
+    "district": "3",
+    "address": "997 hoàng sa p11 q3",
+    "time": "",
+    "price": "<50k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Phở - Miến gà Kỳ Đồng",
+    "district": "3",
+    "address": "14/5Bis Kỳ Đồng P.9 Q.3 HCM",
+    "time": "",
+    "price": "~50k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm Tấm",
+    "district": "3",
+    "address": "Đối diện BHX hẻm 251 Nguyễn Thiện Thuật, Q3",
+    "time": "",
+    "price": "30k-40k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh canh cua Bùi Phát",
+    "district": "3",
+    "address": "453/95 Đ. Lê Văn Sỹ, Phường 12, Quận 3",
+    "time": "",
+    "price": "35-50k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún bò viên Vườn chuối",
+    "district": "3",
+    "address": "116/1 Vườn chuối, Phường 4, Quận 3",
+    "time": "",
+    "price": "34k",
+    "review": "Khẩu phần hơi ít bún, sữa chua ở đây rất ngon"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún bò O Huế",
+    "district": "3",
+    "address": "290/81 Lý Thái Tổ, P1, Q3",
+    "time": "Chiều tới tối",
+    "price": "35-50k",
+    "review": "Mở chiều tối"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Phở cô Nguyệt",
+    "district": "3",
+    "address": "Xe phở đối diện chùa Kim Cương, P.14, Q.3",
+    "time": "",
+    "price": "~40k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Căn tin 15",
+    "district": "3",
+    "address": "15 Nguyễn Gia Thiều, Phường 6, Quận 3",
+    "time": "",
+    "price": "~35k",
+    "review": "Cơm trưa văn phòng rẻ mà nóng hổi, sạch sẽ, tặng kèm ya ua với trà đá"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Xôi Nếp Than Cô Thuý",
+    "district": "3",
+    "address": "209/24 Đ. Lê Văn Sỹ, Phường 12, Quận 3",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "bún bò mỡ nổi cô Như",
+    "district": "3",
+    "address": "274/29 Võ Văn Tần, Phường 5, Quận 3, Hồ Chí Minh",
+    "time": "",
+    "price": "40k",
+    "review": "Rẻ và ngon, được vô danh sách Michelin mà k tăng giá"
+  },
+  {
+    "category": "Món Việt",
+    "name": "cơm tấm hậu",
+    "district": "3",
+    "address": "c/cư Trần Quốc Thảo, 183B Trần Quốc Thảo, Phường 9, Q3",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh mì xíu mại chén đèn dầu",
+    "district": "3",
+    "address": "416G Đ. Nguyễn Thị Minh Khai, Phường 5, Quận 3",
+    "time": "",
+    "price": "5-25k",
+    "review": "Bánh mì xíu mại ngon giống Đà Lạt, bán khuya"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bột chiên Đạt Thành",
+    "district": "3",
+    "address": "277 Võ Văn Tần, Phường 5, Quận 3",
+    "time": "Sau 13h",
+    "price": "35 - 100k",
+    "review": "mở cửa sau 1h"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Nem lụi nướng cô Đào",
+    "district": "3",
+    "address": "Chợ Nguyễn Văn Trỗi, Hẻm 209 Lê Văn Sỹ, P. 13, Quận 3",
+    "time": "",
+    "price": "50",
+    "review": "cô dth, thêm rau bánh tráng bánh hỏi kẹo thoải mái, cuối tuần hết sớm nên tranh thủ trước 19h nha"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh xèo cô Nguyệt",
+    "district": "3",
+    "address": "Chi nhánh Trần quốc toản, Q3",
+    "time": "",
+    "price": ">10k",
+    "review": "Mình hay đặt trên Shopeefood. Mua trên 5 cái là có mã giảm nhiều ùi. Nước chấm bên này là nước chấm đậu phộng hay s ý. Ăn ngon lạ miệng. Cũng có nước mắm nh mn nhớ note vs tiệm nhe."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh mì cô Sáu",
+    "district": "3",
+    "address": "285/26 Võ Văn Tần, P.3, Q.3",
+    "time": "",
+    "price": "20-30k",
+    "review": "Bánh mì cô có nước mắm nhà làm ăn rất dính, pate gan tự làm. Rcm bánh mì bì. Ổ đặc biệt 30k cô cho đủ topping (và cho nhiều), ăn xong no quá trời."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún bò Quán Đen",
+    "district": "3",
+    "address": "725 Hoàng Sa, Quận 3 (Đối diện bờ kênh chỗ Chùa Pháp Hoa)",
+    "time": "16h-19h",
+    "price": "45k-55k",
+    "review": "Bún bò ở đây nêm theo kiểu Sài gòn, thiên về đậm đà, tô 45k đầy thịt, đầy chả, thêm dĩa rau cho thêm, tốp mỡ free (nếu còn). Quán rất đông nên sẽ phải chờ chỗ, nhưng sẽ không lâu. Anh chủ còn nói: Xin lỗi quý khách vì đã đợi lâu. Quán ngồi lề đường mà chất lượng phục vụ như nhà hàng 5 sao vậy đó. Có người dắt xe cho mình."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Tiệm mì mi an",
+    "district": "3",
+    "address": "2/24 Cao Thắng, phường 5",
+    "time": "",
+    "price": "45-70",
+    "review": "Siu ngonnnnn, sợi mì tươi, rcm mng nên ăn sốt tomyum, đi vào cuối tuần hơi đông phải ngồi chờ xíu, với có mấy cái bàn hơi nhỏ"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Lẩu gà lá é",
+    "district": "3",
+    "address": "716B Trường Sa, P. 14, Quận 3, TP. HCM",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bột chiên Lê văn sỹ",
+    "district": "3",
+    "address": "220/138 Đ. Lê Văn Sỹ, Phường 14, Quận 3",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Chay",
+    "name": "Buffet chay Lá",
+    "district": "3",
+    "address": "66/10 Phạm Ngọc Thạch, Phường 6, Quận 3",
+    "time": "",
+    "price": "50k/người",
+    "review": "Này quán chay kiểu buffer, ăn j gắp đó. Món thì sẽ thay đổi theo ngày. Đa dạng các món từ rau xào, gỏi, tới các món nước. Đặc biệt hoành thánh chiên ăn rất cuốn. Có cả chè nữa. Vị rất dịu, vừa ăn, ăn dô làm đảm bảo tịnh tâm lâng lâng lên tới mây"
+  },
+  {
+    "category": "Món Chay",
+    "name": "Nhà Hàng Chay Mộc Nhiên Trường Sa",
+    "district": "3",
+    "address": "810 Đ. Trường Sa, Phường 14, Quận 3",
+    "time": "",
+    "price": "50k/người",
+    "review": "Này quán chay kiểu buffer, ăn j gắp đó. Món thì sẽ thay đổi theo ngày. Đa dạng các món từ rau xào, gỏi, tới các món nước. Đặc biệt hoành thánh chiên ăn rất cuốn. Có cả chè nữa. Vị rất dịu, vừa ăn, ăn dô làm đảm bảo tịnh tâm lâng lâng lên tới mây"
+  },
+  {
+    "category": "Món Âu",
+    "name": "Steak Nam Sơn",
+    "district": "3",
+    "address": "200 Nguyễn Thị Minh Khai P6 Q3",
+    "time": "",
+    "price": "",
+    "review": "Recommend steak đà điểu ạa"
+  },
+  {
+    "category": "Món Âu",
+    "name": "Tái Tái Steakroom",
+    "district": "3",
+    "address": "94 Cách Mạng Tháng Tám",
+    "time": "",
+    "price": "<300K",
+    "review": ""
+  },
+  {
+    "category": "Món Âu",
+    "name": "Gummy Chicken Steak",
+    "district": "3",
+    "address": "2/41 Cao Thắng, P5, Q3",
+    "time": "",
+    "price": "60 - 160k",
+    "review": ""
+  },
+  {
+    "category": "Món Âu",
+    "name": "Serotonin",
+    "district": "3",
+    "address": "444/2/1 Đường cách mạng tháng 8, P11, Q3",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Âu",
+    "name": "No nê pasta",
+    "district": "3",
+    "address": "48 Nguyễn Văn Mai",
+    "time": "",
+    "price": "<300K",
+    "review": ""
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Haohouse Chicken",
+    "district": "3",
+    "address": "174/51/32 Nguyễn Thiện Thuật, phường 3, quận 3",
+    "time": "OFF THỨ 2",
+    "price": "15k-95k",
+    "review": "quán bé bé nằm trong hẻm thôi do cũng là nhà ở nhưng cô chú dễ thương lắm, đồ ăn ngon giá cũng rẻ, mình gọi 3 món là no xỉu luôn rồi á. rcm mng ăn gà xốt sate mật ong, kimbap chiên xù nè"
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Sủi cảo Kon Lou",
+    "district": "3",
+    "address": "3/71/10 Thành Thái, Quận 3",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Nhật",
+    "name": "KAKASHI RAMEN",
+    "district": "3",
+    "address": "13 Cư xá Đô Thành, Q3",
+    "time": "",
+    "price": "100-200k",
+    "review": ""
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Tròn kitchen",
+    "district": "3",
+    "address": "262c lê văn sỹ p14 q3",
+    "time": "16h-22h",
+    "price": "nhiều giá",
+    "review": ""
+  },
+  {
+    "category": "Chè",
+    "name": "Chè cô Hoàng",
+    "district": "3",
+    "address": "955 Trường Sa",
+    "time": "",
+    "price": "< 38k",
+    "review": ""
+  },
+  {
+    "category": "Chè",
+    "name": "Chè Hiển Khánh",
+    "district": "3",
+    "address": "718 Nguyễn Đình Chiểu, Phường 1, Quận 3",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Bánh",
+    "name": "The Donut Club",
+    "district": "3",
+    "address": "62B Phạm Ngọc Thạch Q3 (kế Circle K)",
+    "time": "",
+    "price": "15-35",
+    "review": "Tạm thời là xe bán hàng, sắp tới có mở tiệm collab với chieccupdo, bánh ngon xỉu luôn á"
+  },
+  {
+    "category": "Cafe",
+    "name": "Dulce de Saigon",
+    "district": "3",
+    "address": "382/15 Đ. Nguyễn Thị Minh Khai, Phường 5, Quận 3",
+    "time": "",
+    "price": "60-300",
+    "review": "Bánh ngọt, cookie ngon đỉnh điên nhất sg (mấy cái choco đen có hạt), bánh cà rốt, cheesecake, cái nào cũng nên thử"
+  },
+  {
+    "category": "Cafe",
+    "name": "lazero cf",
+    "district": "3",
+    "address": "7 ngô thời nhiệm q3 ( sau trường marie curie)",
+    "time": "",
+    "price": "45-79",
+    "review": "nước hơi mắc vì ở trung tâm"
+  },
+  {
+    "category": "Cafe",
+    "name": "The Epic Coffee Roaster",
+    "district": "3",
+    "address": "49 Ngô Thời Nhiệm P6 Q3 HCM",
+    "time": "",
+    "price": ">60k",
+    "review": ""
+  },
+  {
+    "category": "Cafe",
+    "name": "Sowee space",
+    "district": "3",
+    "address": "148/3 Lý Chính Thắng, P14",
+    "time": "",
+    "price": "< 55k",
+    "review": "Trà sữa trà đen ngonn điên. Giá hơi cao mà được cái dung tích ít (món nào cũng vậy)"
+  },
+  {
+    "category": "Cafe",
+    "name": "Tiệm cà phê cư xá 30",
+    "district": "3",
+    "address": "30/1F Ngô Thời Nhiệm, Phường 6, Quận 3",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Nước",
+    "name": "Kocha matcha Spot",
+    "district": "3",
+    "address": "47/3 Phạm Ngọc Thạch",
+    "time": "",
+    "price": ">85k",
+    "review": "Quán chuyên matcha, ngon, nhiều loại trà, không gian nhiều ổ điện tha hồ chạy deadline"
+  },
+  {
+    "category": "Trà Sữa",
+    "name": "Trà sữa Vợ nấu",
+    "district": "3",
+    "address": "984 Trường sa",
+    "time": "",
+    "price": "<20<35k",
+    "review": "Quán siêu rẻ, nên thử Trà tắc mật ong nha"
+  },
+  {
+    "category": "",
+    "name": "Cơm tấm 262 Lê Văn Sỹ",
+    "district": "3",
+    "address": "Cuối hẻm 262 Lê Văn Sỹ P14 Q3",
+    "time": "",
+    "price": "<30k",
+    "review": ""
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Flan Ngọc Nga",
+    "district": "4",
+    "address": "Đường 20 Thước, Q4",
+    "time": "",
+    "price": ">10k",
+    "review": "Flan, panna cotta, tàu hũ ngon"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Cá viên chiên",
+    "district": "4",
+    "address": "237 Tôn Đản, P15, Q4",
+    "time": "từ chiều",
+    "price": "5-15k",
+    "review": "Ở đây chiên nước mắm cùng mì ngon bá đạo nha mà tui thích trà đào nhất á! Quán đông nên nóng lắm huhu, nếu gửi xe đối diện có cái chú bảo vệ thì coi chừng lớ ngớ bị mắng á... 😅"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Mì ốc Hến Dì Lan",
+    "district": "4",
+    "address": "20/23 Nguyễn Trường Tộ P13 Q4",
+    "time": "8h30-21h",
+    "price": "35k - 50k",
+    "review": "8h30-21h"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm tấm Hồng Calmette",
+    "district": "4",
+    "address": "134 Hoàng Diệu, p9, q4",
+    "time": "Sau 16h",
+    "price": "",
+    "review": "bán từ 16h"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh mì Lan Mi",
+    "district": "4",
+    "address": "125 Tôn Đản, Phường 15, Quận 4",
+    "time": "",
+    "price": ">40k/ổ",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Mì khô xá xíu Gia Phúc",
+    "district": "4",
+    "address": "198B Xóm Chiếu, Phường 15, Quận 4",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh đúc nóng bà Xuân",
+    "district": "4",
+    "address": "D62 Đ. 46, Phường 5, Quận 4",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Hà Nội siêu ngon",
+    "district": "4",
+    "address": "30 Tôn Đản, Phường 13, Quận 4",
+    "time": "",
+    "price": "48 - 75k",
+    "review": "Thiệt ra tui vẫn chưa có cơ hội thử nhiều quán  lắm, nhma quán này ngon nhaa, tui dính ở đây từ lúc ở SG tới giờ luôn"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bò Bít Tết Hưng Phát",
+    "district": "4",
+    "address": "147 Tôn Đản, Phường 15, Quận 4",
+    "time": "07h-22h",
+    "price": "59k full topping",
+    "review": "Quán bàn cao, sạch sẽ thoáng mát. Phần 59K có buffet rau kèm theo, muốn ăn bao nhiêu ăn, có sốt dầu giấm, sốt chua ngọt cho mình tự làm salad, muốn ăn nhiêu ăn ko tính tiền. Bò cắt dày, nhiều thịt, tương xứng với giá tiền, đắt xắt ra miếng."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún Thịt Nướng Cô Nga",
+    "district": "4",
+    "address": "14 Vĩnh Khánh, Phường 8, Quận 4 (không có chi nhánh)",
+    "time": "",
+    "price": "40k tô đầy đủ",
+    "review": "Quán chỉ có vài bàn ngồi lại, chỗ để xe rất hẹp, USP của cô là thịt nướng mềm đậm vị, chả giò nhân nhiều thịt, đu đủ ngâm chua và nem nướng cực kỳ béo của mỡ heo. Mình chưa thấy chỗ nào làm bún thịt nướng giống cô cả."
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Cơm trộn bò bằm, canh bulgogi bò mỹ nấm",
+    "district": "4",
+    "address": "143 Tôn Thất Thuyết, Phường 15, Quận 4, Hồ Chí Minh",
+    "time": "",
+    "price": "35-120k",
+    "review": "Món Hàn siêu ngon, đi trễ sẽ hơi đông nha mn."
+  },
+  {
+    "category": "Nước",
+    "name": "Trà dâu cô Ba",
+    "district": "4",
+    "address": "163 Bis Tôn Đản, Phường 14",
+    "time": "",
+    "price": ">20k",
+    "review": "Menu đa dạng, trà dâu ngon"
+  },
+  {
+    "category": "Trà Sữa",
+    "name": "trà sữa Xuyến",
+    "district": "4",
+    "address": "129F/95C, Bến Vân Đồn, F8, Q4",
+    "time": "",
+    "price": "10k trở lên",
+    "review": "trà sữa đây rẻ mà ngon nhm hơi ngọt với t, để dành tới tháng hết tiền uống cũng ổn lắm ngon rẻ nhe"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh tráng trộn - Bánh tráng cuốn cô Nga",
+    "district": "5",
+    "address": "18A Nguyễn Kim, P12, Q5 (cổng sau THPT Hùng Vương)",
+    "time": "Trưa tới 19h",
+    "price": "20 - 40k",
+    "review": "bán tầm trưa chiều tới 6 7h tối"
+  },
+  {
+    "category": "Bánh",
+    "name": "Bánh xếp chiên (bánh quai vạt)",
+    "district": "5",
+    "address": "Trước THCS Trần Bội Cơ - 266 Hải Thượng Lãn Ông, P14, Q5",
+    "time": "Chiều tới Tối",
+    "price": ">15k",
+    "review": "to ú nu, chấm tương ớt đã vl"
+  },
+  {
+    "category": "Bánh",
+    "name": "Bánh bò thốt nốt",
+    "district": "5",
+    "address": "xe đẩy gần khúc 102 Trần Bình Trọng, P1, Q5",
+    "time": "Sáng tới 18h",
+    "price": "7k-11k",
+    "review": "sốt đậu phộng ngon zl luôn á lần tui ăn 2 cái :))), mà trưa nó hay đông chờ hơi mệt xíu"
+  },
+  {
+    "category": "Bánh",
+    "name": "Minsu Bakery",
+    "district": "5",
+    "address": "207a Đ. Nguyễn Biểu, Phường 2, Quận 5, Hồ Chí Minh",
+    "time": "",
+    "price": ">10k",
+    "review": "ngon và siêu rẻ (hotdog, bánh mì gà cay, hộp bông lan trứng muối mini,...)"
+  },
+  {
+    "category": "Chè",
+    "name": "Koo Kui Desserts - Cổ Cư Chè Quán",
+    "district": "5",
+    "address": "949 Đ. Nguyễn Trãi, Phường 14, Quận 5",
+    "time": "",
+    "price": "40 - 70k",
+    "review": "gần Dimsum Học Lạc, có thể đi bộ qua lại được"
+  },
+  {
+    "category": "Chè",
+    "name": "Chè Lâm Thạnh",
+    "district": "5",
+    "address": "486, Trần Hưng Đạo, phường 14, Quận 5",
+    "time": "",
+    "price": "15-32",
+    "review": "Chè ba màu ở đây siu ngon <3 Không có trên app"
+  },
+  {
+    "category": "Chè",
+    "name": "Chè cột điện",
+    "district": "5",
+    "address": "476 Trần Hưng Đạo",
+    "time": "",
+    "price": "15-40k",
+    "review": ""
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Dong Seoul",
+    "district": "5",
+    "address": "258 Trần hưng đạo, P11, Quận 5",
+    "time": "",
+    "price": ">45k",
+    "review": "Mn đi ăn nên kêu mì tương đen, thịt heo chiên chua ngọt nhe. Đi 2 ng nên kêu phần nhỏ thui là ăn vừa no ạ."
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Bánh xếp",
+    "district": "5",
+    "address": "565/54 Đ. Nguyễn Trãi, Phường 7, Quận 5, Hồ Chí Minh",
+    "time": "Sáng tới Trưa",
+    "price": "5-6k/c",
+    "review": "cô bán xe đẩy nhe, lần t mua 10 cái t ăn mới đã kkk, nước chấm dính vl với tầm trưa là hết òi"
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Cơm chiên 33 Lão Tử (bếp xanh, cô trung niên nấu)",
+    "district": "5",
+    "address": "33 Đ. Lão Tử, Phường 11, Quận 5, Hồ Chí Minh",
+    "time": "",
+    "price": "35k",
+    "review": "Phải đúng quán nha! Quán có cái bếp xanh cũ cũ á. 1 phần siêu nhiều cơm siêu ngon luôn"
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Khổ qua cà ớt chế Trang",
+    "district": "5",
+    "address": "234 Đ. Phùng Hưng, Phường 14, Quận 5, Hồ Chí Minh",
+    "time": "13h-18h",
+    "price": "~40k",
+    "review": "nước dùng thanh và ngon nhắm"
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Dimsum Học Lạc",
+    "district": "5",
+    "address": "38B Học Lạc, Phường 14, Quận 5",
+    "time": "",
+    "price": "35 - 48k",
+    "review": "rất ngon"
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Sủi cảo Sâm",
+    "district": "5",
+    "address": "409/12 Đ. Nguyễn Trãi, Phường 7, Quận 5, Hồ Chí Minh",
+    "time": "",
+    "price": "50k >",
+    "review": "Quán nằm trong hẻm kế bên Phở Lệ, đi sớm tầm 4h30 (quán hay hết sớm), nhớ xin thêm tóp mỡ nhe ngon lớm"
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Mì hoành thánh Papa Lee's Noodle",
+    "district": "5",
+    "address": "271, Trần Phú, P7, Q5",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Há cảo Phánh",
+    "district": "5",
+    "address": "Lô B Chung Cư, Đ. Nguyễn Trãi, Phường 7, Quận 5",
+    "time": "",
+    "price": "",
+    "review": "Há cảo đồ có 3k/viên mà viên cũng to á"
+  },
+  {
+    "category": "",
+    "name": "Dimsum Mr. Hào",
+    "district": "5",
+    "address": "175 Trần Tuấn Khải, Phường 5, Quận 5, Hồ Chí Minh, Việt Nam",
+    "time": "16:30–22:00",
+    "price": "~100k",
+    "review": "quán lề đường nhỏ, có không gian ngồi trong nhà, ổn trong tầm giá Q5 sát bên Q1,Q10. Mọi người nên ăn thử Sủi Cảo Chiên bạn mình rất hay ăn nhưng mà món đón kh phải gu của mình. Quán đi tầm 7,8h rất dễ hết món ngon. Gu ăn uống mình rất dễ nên mình thấy okee trong tầm gía"
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Quán ăn Sài Gòn",
+    "district": "5",
+    "address": "938 Đ. Trần Hưng Đạo, Phường 7, Quận 5",
+    "time": "",
+    "price": ">70",
+    "review": "Bán đồ hoa, dimsum ngon, bánh cuốn tôm, chân gà tàu xì, sườn non, há cảo sò điệp nhức nách"
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Zan Tai Wei 讚台味 - Trà Sữa & Mì Bò Đài Loan",
+    "district": "5",
+    "address": "922 Đ. Trần Hưng Đạo, Phường 7, Quận 5",
+    "time": "",
+    "price": "~80k",
+    "review": ""
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Sushi MH",
+    "district": "5",
+    "address": "185/2 Nguyễn Văn Cừ, P2, Q5",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Sushi N",
+    "district": "5",
+    "address": "71 trần tuấn khải phường 5 quận 5",
+    "time": "",
+    "price": "60k/p",
+    "review": "Search quán coi địa chỉ nha nhiều chi nhánh lắm. 2 người ăn 1 mẹt cũng thấy no nữa"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Phở Hà Nội",
+    "district": "5",
+    "address": "499 Đ. An Dương Vương, Phường 7, Quận 5",
+    "time": "",
+    "price": ">70k",
+    "review": "Phở người Bắc chính gốc, không bị quá nhiều mỡ, ăn thanh đạm mà ngon lắm á"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh canh cua Bà Ba",
+    "district": "5",
+    "address": "84/6 Nguyễn Biểu p1",
+    "time": "",
+    "price": "100k",
+    "review": "chỗ này t đến ăn vì cái nồi bánh canh, ăn ổn áp, 2 người ăn no nhe"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Hủ tiếu mì Bà Cao",
+    "district": "5",
+    "address": "Chung cư Nguyễn Trãi lô A, 004 Lô A, Phường 7 Q5",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh canh bột gạo",
+    "district": "5",
+    "address": "131 Đ. Lê Hồng Phong, Phường 2, Quận 5",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh mì Tăng",
+    "district": "5",
+    "address": "822 Nguyễn Trãi P14, Q5",
+    "time": "6h-22h",
+    "price": ">30k",
+    "review": "Bánh mì thịt có xíu mại, ăn ít thì 2 người/1 ổ vẫn okee lun"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm tấm bé Như",
+    "district": "5",
+    "address": "388 Trần Phú, P7, Q5",
+    "time": "11h tới tối",
+    "price": ">35k",
+    "review": "ngon bổ rẻ, có kèm chén canh 😛"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Súp cua xe đẩy",
+    "district": "5",
+    "address": "Xe đẩy Súp cua từ Hội Quán Tuệ Thành quẹo phải đi lên một xíu. Trước trường THCS Mạch Kiếm Hùng",
+    "time": "Mở buổi sáng, buổi chiều không chắc",
+    "price": "25k",
+    "review": "25k mà no quá tr luôn, có óc heo, trứng bách thảo, ... và bóng cá. Bạn nào ăn k nhiều thì mua phần nhỏ thôi"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Mì trộn tóp mỡ trứng lòng đào Bãi Sậy",
+    "district": "5",
+    "address": "566 Nguyễn Trãi, P. 8, Quận 5",
+    "time": "",
+    "price": "38-52k",
+    "review": "Ngon nhưng khá đắt so với cảm nhận mình á =))))"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Xôi mặn (xôi nhà xác =))))",
+    "district": "5",
+    "address": "409 Trần Phú, P7, Q5",
+    "time": "Chiều tới khuya",
+    "price": "20-25k",
+    "review": "Xôi khá ít (mắc) nha mà nó ngon vl 😭"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm tấm An Dương Vương (nhiều đồ ăn)",
+    "district": "5",
+    "address": "502 Đ. An Dương Vương, Phường 4, Quận 5, Hồ Chí Minh",
+    "time": "7h-21h",
+    "price": ">50k",
+    "review": "nó mắc mà nó ngon zl 😔 rcm gọi sườn miếng, sườn cây,..."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Súp cua xe đẩy",
+    "district": "5",
+    "address": "Góc đường giao giữa Nguyễn Trãi với Nguyễn Án (đối diện THCS Mạch Kiếm Hùng)",
+    "time": "Sáng tới trưa",
+    "price": "15-25k",
+    "review": "có bánh ăn kèm nữa, ngon và đầy ụ luôn á"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm Cô Hiền",
+    "district": "5",
+    "address": "Gần ĐHSP TPHCM",
+    "time": "T2-T6 ( 9h30-1h trưa)",
+    "price": "đồng giá 25-27k",
+    "review": "rất rcm cho sinh viên và những bạn nào cuối tháng kẹt tiền nma thèm cơm ha, cô bán trưa thui nma cô vui vẻ với dth lắm nè, 2 món thì 30k nha, xin cô thêm cơm cô k lấy tiền nè. Đáng để thử nha."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm cà ri gà chiên xù",
+    "district": "5",
+    "address": "53 Nguyễn Thời Trung, P. 6, Quận 5",
+    "time": "",
+    "price": "",
+    "review": "Hơi cay cay xíu nha"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh canh cua 14",
+    "district": "5",
+    "address": "14 Trần Bình Trọng Q5",
+    "time": "",
+    "price": "50-100k",
+    "review": ""
+  },
+  {
+    "category": "Nước",
+    "name": "Cacao dừa Dì Lan",
+    "district": "5",
+    "address": "329 Hùng Vương, P9, Q.5",
+    "time": "",
+    "price": "20 - 5k",
+    "review": "Hồi 2017 còn ngon, giờ k bằng nhưng cũng có thể thử cho biết"
+  },
+  {
+    "category": "Nước",
+    "name": "Cacao bà Tám",
+    "district": "5",
+    "address": "Chung cư Chợ Quán, 14 Đ. Trần Bình Trọng, P1, Q5",
+    "time": "",
+    "price": ">20k",
+    "review": "GIỮ XE 5K. Vị cũng cũng á, có bánh mì chấm ăn kèm, trân châu khổng lồ bth"
+  },
+  {
+    "category": "Nướng",
+    "name": "Lò Đất BBQ",
+    "district": "5",
+    "address": "159 Trần Tuấn Khải, Q5",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Trà Sữa",
+    "name": "Trà sữa, chè khúc bạch AZ",
+    "district": "5",
+    "address": "59 Đ. Nguyễn Biểu, Phường 1, Quận 5",
+    "time": "",
+    "price": ">20k",
+    "review": "Rcm trà thái tắc (ngon nha chua chua ngọt ngọt á nên thử), khúc bạch và phô mai tươi/mặn, còn trà sữa bth thui"
+  },
+  {
+    "category": "Trà Sữa",
+    "name": "Trà sữa Nhỏ Xíu",
+    "district": "5",
+    "address": "65 Nguyễn Biểu P1, Q5",
+    "time": "",
+    "price": ">15k",
+    "review": "ngon, rẻ, topping là trân châu hoặc thạch mn kêu nha"
+  },
+  {
+    "category": "Trà Sữa",
+    "name": "Trà sữa Châu Viên",
+    "district": "5",
+    "address": "149 Cao Đạt, P1, Q5",
+    "time": "",
+    "price": "10-30k",
+    "review": "Gần cầu chữ Y"
+  },
+  {
+    "category": "Cafe",
+    "name": "Namba roastery",
+    "district": "6",
+    "address": "153 Bà Hom P13, Q6",
+    "time": "",
+    "price": "40-70k",
+    "review": "Rất là highly recommend cho mom nào thích yên tĩnh, nước ngon, nvien cute nhiệt tình, mát rượi. Quán ruột chạy deadline của tui ớ"
+  },
+  {
+    "category": "Lẩu",
+    "name": "Lẩu sa tế uyên ương",
+    "district": "6",
+    "address": "743/34 Đ. Hồng Bàng, Phường 2, Quận 6",
+    "time": "",
+    "price": "150k - 250k",
+    "review": ""
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Hủ tiếu xào A Dìn",
+    "district": "6",
+    "address": "E39 cư xá Phú Lâm B phường 13, quận 6",
+    "time": "",
+    "price": "<50",
+    "review": "Món đồ xào người hoa trời má ơi nó ngon, thơm mùi khói và rất rcm cho cư dân mình nheee ; ê ngon thiệt nha kkk"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cháo mực (khô mực)",
+    "district": "6",
+    "address": "77 Đ. Phạm Đình Hổ, Phường 2, Quận 6, Hồ Chí Minh",
+    "time": "18h-0h",
+    "price": "25k",
+    "review": "tui ăn thấy lạ lạ mà cũng ngon á nên thử, cô chú dễ thương lắm các môm ơiii"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh bèo, bánh cuốn, bánh bột lọc, bánh miền Trung đó",
+    "district": "6",
+    "address": "120 Phạm Văn chí P1 Q6",
+    "time": "",
+    "price": "25-30",
+    "review": "Ngon, sạch sẽ, dịu kha. Bán tầm xế chiều"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm tấm áo xanh dương (không nhớ tên)",
+    "district": "6",
+    "address": "gần chân cầu Hậu Giang, kế quán chay, nhân viên mặc áo màu xanh xương",
+    "time": "chiều-> tối",
+    "price": "",
+    "review": "ngon"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún đậu mắm tôm cô Huệ",
+    "district": "6",
+    "address": "E1A, Cư Xá Phú Lâm B, P.13, Quận 6, Hồ Chí Minh",
+    "time": "mở sau 4h chiều",
+    "price": ">40k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Phá lấu",
+    "district": "6",
+    "address": "26 Phạm Văn Chí, phường 1, Quận 6",
+    "time": "",
+    "price": "<50",
+    "review": "Nó dịu, nó keooo, nó béo, nó ngon khó cưỡng"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Cá viên chiên Hùng Phát",
+    "district": "7",
+    "address": "94 đường số 7, Tân Kiểng, q7",
+    "time": "",
+    "price": "",
+    "review": "chiên mắm ngonnnnnn"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Khoai lang - mỡ - đủ thứ chiên chị Lan",
+    "district": "7",
+    "address": "659 đường Trần Xuân Soạn, Tân Hưng, Quận 7",
+    "time": "",
+    "price": "> 15k",
+    "review": "T ăn quán này từ hồi nó chưa hot trên tiktok cơ, quán siêu đông luôn. Tại vì vừa ngon vừa rẻ í, cô chú có lắc phô mai với lắc xí muội nữa. Highly rec cho hôm nào buồn mồm muốn nhai cgi đó"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bắp nướng 98A",
+    "district": "7",
+    "address": "98A đường số 79, Tân Quy, Quận 7",
+    "time": "",
+    "price": "> 15k",
+    "review": "Ở đây vừa có bắp mỹ vừa có bắp nếp nướng luôn í, bắp nướng bằng than nhma hạt bắp không bị khô, rất mềmm. Quán sẽ trộn bắp với mỡ hành, topping các thứ nên ăn siêu vừa vị t luôn í. Khoai lang nướng cũng ngon đỉnh chóp luônnn, củ nào củ nấy ứa mậttt. Ghé quán ăn đi cmày ớiii"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Quán ăn vặt Trâm Vàng",
+    "district": "7",
+    "address": "26 Đường Số 7, Tân Kiểng, Quận 7 (Cẩn thận nhầm với quán xiên bẩn 26A bên cạnh nghenn)",
+    "time": "",
+    "price": "> 10k/món",
+    "review": "Menu của cô chú siêu nhiều mà chất lượng luôn í, t ăn món nào cũng thấy vị sạch sẽ như ở nhà làm (không điêu). Nhma khs cô chú không add quán trên gg maps nữa. T ăn món nào thấy cũng ngon, từ xiên bẩn đến chân gà sốt thái, rùi tok lắc phô mai, cơm chiên, mì xào,... Ncl ngon lắm, nước cũng ngon, cá nhân t thấy ngon x100 lần so với mấy quán ăn vặt đường đôi khu Q7 luôn í. Siêu đáng thử. \nNhma lúc ghé quán thì mấy mom cẩn thận bị nhầm với quán ăn vặt (của anh chị trẻ tuổi) kế bên nhaa. Quán này nằm hơi khuất trong một căn nhà trệt kiểu xưa cũ, có một chú ấy menu với chạy bàn íii"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Ăn vặt (Bánh flan, panna cotta, chè,...)",
+    "district": "7",
+    "address": "36/11 Đường Số 11, Phường Tân Kiểng (nằm sau trường Lương Thế Vinh)",
+    "time": "",
+    "price": ">20k/món",
+    "review": "Có đủ mấy món ăn vặt (bánh tránh, chè, chén cút nướng, bột chiện, trà sữa,..) nhưng ngon nhất là bánh flan và panna cotta. Siu béo, mềm mịn và có topping nữa. Rất đông khách"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh tráng trộn & chấm",
+    "district": "7",
+    "address": "Đường số 14, Tân Phong, Quận 7 (nằm sau SC Vivo city)",
+    "time": "OFF CN",
+    "price": "> 15k",
+    "review": "CÓ TRÊN GRAB. Quán có bánh tráng chấm siêu ngon, tui bị dính cái sốt ở đây éee, bánh tráng trộn cũng ngon nốt. Nhma hình như CN cô sẽ nghỉ nhaaa"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Kem Saigon",
+    "district": "7",
+    "address": "13B đường 12B Cư Xá Ngân Hàng Khu phố 5, Đ. Trần Xuân Soạn, Tân Thuận Tây, Quận 7",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Xôi sầu riêng",
+    "district": "7",
+    "address": "Góc đường Lâm Văn Bền giao với Nguyễn Thị Thập, Quận 7",
+    "time": "từ Chiều",
+    "price": ">10k",
+    "review": "ăn từ nhỏ tới luôn, ngon bá đạo nhưng mà ăn chơi thui chứ tầm 2-3c mới no được"
+  },
+  {
+    "category": "Bánh",
+    "name": "Kute Donuts",
+    "district": "7",
+    "address": "74 Đ. Phạm Văn Nghị, Tân Phong, Quận 7",
+    "time": "",
+    "price": "> 25k",
+    "review": "Mom nào thích ăn donut thì tấp vào đây liền cho ttt. Donut siêu ngon, ráo dầu, mềmmm. Mỗi mùa lễ còn có seasonal donut nữa. Quá đã"
+  },
+  {
+    "category": "Bánh",
+    "name": "Bánh kem Thỏ Tây",
+    "district": "7",
+    "address": "51/54 Mai Văn Vĩnh, Tân Quy, Quận 7",
+    "time": "",
+    "price": "> 10k",
+    "review": "Quán này siêu đông luôn, lúc nào chạy ngang cũng thơm nồng mùi bánh mì vừa ra lò. Ở quán có siêu nhiều siêu nhiều loại bánh, từ bánh ngọt đến bánh mặn, mà giá cả HS-SV, bánh mặn hầu hết đều từ 10 - 15k. T thấy bánh tart trứng ở đây ngonn, t hay ăn món này, bạn t cũng khen bánh Flan nữa. Bình thường t hay mua về bỏ tủ đông, sáng dậy nướng lại bằng NCKD, +1 bữa sáng nhanh - gọn - lẹ. Hổm t cũng có thử đặt bánh kem sinh nhật ở đây, thì bằng 1 cách nào đó, t thấy bánh ở đây siêu rẻ so với mặt bằng chung, mà nó ngon mới hay íii. Phụ kiện đi kèm free, được chọn nhiều cốt bánh, siêu ưnggg"
+  },
+  {
+    "category": "Cafe",
+    "name": "Tiệm Fulleaf",
+    "district": "7",
+    "address": "65 Mai Văn Vĩnh, Tân Quy, Quận 7",
+    "time": "",
+    "price": ">20k",
+    "review": "Hôm nào quán Trà và Sữa bên trên đóng cửa thì t sẽ té sang quán này uống, rẻ nhma cũng ngon nốt. T siêu thích trà sữa thái đỏ ở đây, kiểu nó rõ vị thái đỏ vãiii. Trà sữa lài gì đó cũng ngon luônnn"
+  },
+  {
+    "category": "Cafe",
+    "name": "Nhà tui cà phê",
+    "district": "7",
+    "address": "11 đường số 15, Tân Kiểng, Quận 7",
+    "time": "",
+    "price": "",
+    "review": "matcha cacao ngon, nhân viên siêu nhiệt tình"
+  },
+  {
+    "category": "Chè",
+    "name": "Chè 1304",
+    "district": "7",
+    "address": "1304 Huỳnh Tấn Phát, Phú Mỹ, Quận 7",
+    "time": "",
+    "price": "15k-30k",
+    "review": "chè thái ngon cực"
+  },
+  {
+    "category": "Lẩu",
+    "name": "Lẩu gà lá é Phú Yên Quán",
+    "district": "7",
+    "address": "71 Đ. Nguyễn Thị Thập, Bình Thuận, Quận 7",
+    "time": "",
+    "price": "> 200k",
+    "review": "Một quán lẩu gà lá é cũng khá ổn cho mí mom nào thèm lẩu gà mà không thể lên ĐL ăn. Bình thường t hay gọi 1 lẩu gà lá é nhỏ, nhma vẫn đầy gà + măng + nấm. Ncl ngon tuyệt vời, nước lẩu vừa mồm luôn. -1đ tại vì dạo này quán chuyển sang dùng gà công nghiệp thay vì gà ta như trước nữa"
+  },
+  {
+    "category": "Món Âu",
+    "name": "Mr.Beefsteak",
+    "district": "7",
+    "address": "285 Lâm Văn Bền, Bình Thuận, Q7",
+    "time": "",
+    "price": "100 - 300",
+    "review": "Quán đồ Âu, pasta, steak và cá ở đây rất ngon. Không gian quán không quá to. Decor đẹp, ấm áp"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Bonguu Beer",
+    "district": "7",
+    "address": "S48-1 Sky Garden 2, Phú Mỹ Hưng, Phường Tân Phong, Q7",
+    "time": "",
+    "price": "> 100k",
+    "review": ""
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Oppa Korean Food",
+    "district": "7",
+    "address": "Số 158, đường 79, phường Tân Quy, Quận 7",
+    "time": "",
+    "price": "25-50k",
+    "review": "Quán ngon và rẻ lắm, còn đầy ú nữa, mấy món Hàn siu hợp gu mình, anh chị chủ nice lúm. Nhma quán hơi nhỏ nên mng để ý xíu thì mới nhìn thấy"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Mì tương đen Hoa Sinh Gak",
+    "district": "7",
+    "address": "38-40 Khu Phố Hưng Phước 3, Tân Phong, Quận 7",
+    "time": "",
+    "price": "> 90k/món",
+    "review": "Bestttttttttttttttttttttt mì tương đen trong lòng t luôn. Thề không đắng, rất ngon rất đáng thử, ngon hơn các quán hot tiktok luôn. Thử với thịt chiên xù đi, t đảm bảo"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Moon Tokbokki",
+    "district": "7",
+    "address": "68 Cao Triều Phát, Tân Phong, Quận 7",
+    "time": "",
+    "price": "100 - 200k/người",
+    "review": "Bình thường t thấy mấy quán Hàn chỉ nổi bật một món thui, kiểu quán X ngon mì tương đen, quán Y ngon mì lạnh. Nhma cái quán nàyyyy, best tokbokki, tr ơi tok nó ngon kinh khủng. Còn các món khác cũng ngon nốt luôn, kiểu cả menu ngon đều í. Kimbap cũng ngon nè, chả cá cũng ngonn, mandu thì vỏ mỏng giòn tan (không như siêu thị), đáng thử lắmm. Mà giá cả phải chăng trong PMH nữa"
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Há cảo xíu mại",
+    "district": "7",
+    "address": "142 Đ. Lâm Văn Bền, Bình Thuận, Quận 7",
+    "time": "",
+    "price": "Đồng giá 3,2k/viên",
+    "review": "Há cảo cô chú bán ngon, siêu rẻ, mình hay mua một phần thập cẩm nhỏ mà ăn no ứ hự luôn. Cũng đáng thử trong tầm giá íii"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún bò Sông Hương",
+    "district": "7",
+    "address": "587 Huỳnh Tấn Phát, Tân Thuận Đông, Q7",
+    "time": "",
+    "price": ">40",
+    "review": "Rất là ngon"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh đa cua - Bún cá Anh Thư Hải Phòng",
+    "district": "7",
+    "address": "3 Đ. D1, Phú Mỹ, Q7 (kế nhà thuốc Long Châu + Minh Thi)",
+    "time": "",
+    "price": ">10",
+    "review": "Đi buổi chiều có bán bánh xèo miền Trung nữa nha"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún bò 47 Ngọc Nga",
+    "district": "7",
+    "address": "47 đường số 41 phường Tân Quy q7",
+    "time": "",
+    "price": "40k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún đậu nhà tao",
+    "district": "7",
+    "address": "595 Lê Văn Lương, P.Tân Phong, Q7",
+    "time": "",
+    "price": "<200k",
+    "review": "Rẻ mà nhiều nha má, đủ thể loại chả cốm, nem chua rán, giò sụn, chả giò các kiểu, thịt chân giò. Đặc biệt bún rau thêm free =))))"
+  },
+  {
+    "category": "Món Việt",
+    "name": "bún bò huế cô Xuân chợ Đông Ba",
+    "district": "7",
+    "address": "72 Đường số 79, Tân Quy, Quận 7, Hồ Chí Minh",
+    "time": "",
+    "price": "55 - 70k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh cuốn nóng Cao Bằng",
+    "district": "7",
+    "address": "1266 Huỳnh Tấn Phát, Phú Mỹ, Quận 7",
+    "time": "",
+    "price": ">45k",
+    "review": "Ngon, ăn lạ miệng, nhớ đi sớm tầm trước 7h tối"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún chả Hà Nội",
+    "district": "7",
+    "address": "34 Cao Triều Phát, Phú Mỹ Hưng",
+    "time": "",
+    "price": "60+",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Gỏi cuốn",
+    "district": "7",
+    "address": "79 Mai Văn Vĩnh, Tân Quy, Quận 7 (chị chủ không để gg maps nên mình notes đỡ địa chỉ gần quán nhất nhaa, lại đó sẽ thấy một quầy gói cuốn 7 cá/cuốn màu xanh)",
+    "time": "",
+    "price": "7k/cuốn",
+    "review": "7k một cuốn nhma cuốn ú nụ, siêu chất lượng với đủ bún, rau (salad, rau thơm, giá) và tôm, thịt. Sốt chấm của chị làm cũng ngon nốt luôn í. Quan trọng là tui thấy nó cũng sạch sẽ luônn"
+  },
+  {
+    "category": "Món Việt",
+    "name": "min tan",
+    "district": "7",
+    "address": "103 Số 17, Tân Quy, Quận 7, Thành phố Hồ Chí Minh",
+    "time": "",
+    "price": ">45k",
+    "review": "ối zời ơi ngon kinh khủng khiếp lun í 🙌🏻 khẩu phần ăn nhiều lắm, ăn no thở ko nổi, niêu cơm thạch sanh hay gì í, ăn mãi ko thấy hết 🤓"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Quán bánh cuốn Lạng Sơn",
+    "district": "7",
+    "address": "Nằm trong chung cư Hoàng Anh Gia Lai 1, 357 Đ. Lê Văn Lương, Tân Quy, Quận 7",
+    "time": "",
+    "price": "> 40k",
+    "review": "Quán này t thấy trên tiktok nhma xứng đáng để fomo nha. Ngoài bánh cuốn nóng hổi vừa thổi vừa ăn ra thì quán còn nhiều món ngon lắm, t hay ăn bún mọc ở đây. Một tô 4x cá mà mọc với thịt viên đầy ú ụ. Cô chú bán cũng chục năm rùi í, siêu thân thiện luônn"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún đậu Xưa",
+    "district": "7",
+    "address": "111B Đường số 79, Tân Quy, Quận 7",
+    "time": "",
+    "price": "> 60k",
+    "review": "Quán bún đậu ruột bên Q7 của tui luôn, tui là cạ cứng bún đậu nên cũng ăn giáp bên mé q7 rùi, chỉ mỗi quán này là mắm tôm ngon thui í, topping nóng hổi giòn tan. Bạn tui không ăn được mắm tôm nên lần nào cũng gọi nước mắm, nhma cổ vẫn khen nước mắm ở đây ngon í (có 2 option mắm chua với mắm ngọt nhaa)"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bò Lá Lốp - Gỏi Cuốn 268",
+    "district": "7",
+    "address": "31G Đ. Số 14, Tân Quy, Quận 7",
+    "time": "",
+    "price": ">35k",
+    "review": "Quán hơi nhỏ, ít chỗ ngồi (chỉ có 2 3 chiếc bàn ghế nhựa thui), chủ yếu sẽ bán mang về. Nhma bù lại thịt bò lá lốt với thịt mỡ chài ăn rất ngon, thịt nướng lên mềm ẩm. Anh chủ vui tính, rau bánh tráng, nước chấm xin thoải mái không lấy xiền"
+  },
+  {
+    "category": "Nước",
+    "name": "Trà & Sữa",
+    "district": "7",
+    "address": "Đường số 10, Tân Quy, Quận 7 (Gần Circle K)",
+    "time": "",
+    "price": ">20k",
+    "review": "Quán trà sữa ruột của tt, trà sữa rẻ tầm 25k nhma siêu đậm vị trà (t có thể cảm nhận được sự khác biệt rất rõ của hồng trà, lục trà, olong cùng các thể loại latte, trà sữa trong menu luôn í). Trân châu/topping các loại cũng ngon nốt. Ai muốn thức đêm thì cũm có thể qua đây uống thử. Nhma anh chủ bán siêu chill, mở trễ đóng sớm, hay tắt app, với hay nghỉ nữa 🥹"
+  },
+  {
+    "category": "Nướng",
+    "name": "Quán nướng Bảo Đăng",
+    "district": "7",
+    "address": "1489 Huỳnh Tấn Phát, Phú Mỹ, q7",
+    "time": "",
+    "price": "",
+    "review": "ngồi lề đường chill, giá vừa tầm, nhiều món"
+  },
+  {
+    "category": "Ốc",
+    "name": "Ốc Kiều",
+    "district": "7",
+    "address": "137 Đ. 17, Tân Thuận Tây, Quận 7",
+    "time": "",
+    "price": "> 40k/món",
+    "review": "Ê t thề cái quán này ngon vãi í, rẻ nhma ốc siêu chất lượng so với giá, t vô tình thấy nó trong một lần chặt hẻm, nhma đến giờ vẫn ít thấy tiktoker review nên t thấy nó hơi flop với giới trẻ bọn mình í. Bình thường t đi ăn toàn cô chú anh chị 9x đổ lên thui. Ngon lắm đi ăn đi. Nhma t không rec các loại nghêu hấp đâu nhe, t thấy nghêu ăn uci nhất là nghêu hấp thái. Còn lại các món nướng, xào bơ, xào rau muống đều ngonnn"
+  },
+  {
+    "category": "",
+    "name": "Chú Đào Lochi",
+    "district": "7",
+    "address": "524 Lê Văn Lương, Tân Hưng, quận 7",
+    "time": "",
+    "price": "28-55k",
+    "review": "siêu ngon siêu rẻ siêu nhiều, nhân viên thân thiện nhiệt tình, mình note gì quán cũng đọc và làm theo, quán còn note lại siêu đáng yêu nữa. Bữa mình đi ăn thấy chị chủ gửi thêm tiền cho mấy chú grab nữa, dễ thương xỉu. Quán còn có trà đá free và khăn giấy khô (tr ơi thứ siu hiếm khi ghé mấy quán ăn)."
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Tré trộn kiều quách",
+    "district": "8",
+    "address": "25 Đường 302 Bông Sao Quận 8",
+    "time": "",
+    "price": "50-100k",
+    "review": "Tré trộn khá ngon, 100k nhiều xỉu luôn."
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh tráng A Día",
+    "district": "8",
+    "address": "128 Hưng Phú, P.Hưng Phú, Q8",
+    "time": "",
+    "price": ">25k",
+    "review": "ăn ổn, nhiều topping, sau này tăng giá nên tui cũng bớt ghé"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm 142",
+    "district": "8",
+    "address": "142 Đ. Ba Đình, Phường Hưng Phú, Quận 8, Hồ Chí Minh",
+    "time": "9h-22h",
+    "price": ">50k",
+    "review": "Cơm gà đỉnh nha, đi đôi với giá là miếng gà to chà bá ăn 2 lần mới xong á, mấy món khác cũng ngon"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Xôi sáng",
+    "district": "8",
+    "address": "Đầu hẻm 657 Ba Đình P9, Q8 (góc cầu NTP)",
+    "time": "6h-9h",
+    "price": ">10k",
+    "review": "cô có cái quầy ngồi trên vỉa hè bán thui, xôi mặn ngon nheee"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Hủ tiếu bò viên - Hồng bò viên",
+    "district": "8",
+    "address": "68 Đ. Tuy Lý Vương, Phường Xóm Củi, Q8 (Kế Coop Mart)",
+    "time": "8h tới Chiều",
+    "price": ">35k",
+    "review": "Chú ý đi đúng quán nha, ngồi vỉa hè á. Bò viên đúng đỉnh ngon xỉu luôn. Cô bán dth vãi luôn á ❤"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Xôi gà Ba Phương",
+    "district": "8",
+    "address": "Bán dọc đường Phạm Thế Hiển, đêm bán ở Ngã tư Phạm Hùng- Tạ Quang Bửu",
+    "time": "17h-22h30",
+    "price": "20- 30k",
+    "review": "Ko biết hợp vị mọi người ko chứ tui ăn thấy ngon với khách mua cũng nhiều nữa. Đi từ Q5 qua ngay ngã tư nhìn bên trái là thấy à. Tầm 5h là anh chị đẩy xe ra ngã tư, tầm 10h30 -11h tối là hầu như hết á"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún cá nam vang Ba Quít",
+    "district": "8",
+    "address": "801/79/10 Phạm Thế Hiển, P4, Q8 (Đối diện 893 Phạm Thế Hiển)",
+    "time": "",
+    "price": "40k-120k",
+    "review": "Quán nằm trong hẻm, có thể hỏi mn xung quanh quán ba quít. Quán này của ba mình á bán sáng thui à, tô bình thường thì 40 còn thêm đầu cá thì tuỳ size, ba mình bán hơn 30 năm rùi nên bạn ghé ăn thử nhaaa"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cháo mực",
+    "district": "8",
+    "address": "Trước chợ Phạm Thế Hiển, đường Phạm Thế Hiển, p.5",
+    "time": "16h-20h",
+    "price": "Từ 15k",
+    "review": "Bên này là nơi cứu đói tui mỗi lúc hết tiền, cháo ăn hơi bị ngon luôn,tính ăn thử 1 lần vì đi ngang, ko ngờ nó ngon mà ngày nào tui cũng phải ăn. Nhma lâu lâu vắng bóng bất chợt á :( Tầm 4h chiều là bán tới tối chắc 7-8h á"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Xôi lá chuối tôm khô",
+    "district": "8",
+    "address": "271 Tùng Thiện Vương - gần khu chợ Xóm Củi",
+    "time": "6h-10h",
+    "price": "> 17k",
+    "review": "Đợt ăn thử lần thôi, xôi nó ngon, khá lạ nhma ăn lại rất là dính, tuy chờ lâu một xíu nhma xứng đáng. \nChỉ bán buổi sáng từ 6h- 10h nhma tầm 7h30 là xếp hàng đông lắm á"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Quán cơm - Bún bò Bé Thủy",
+    "district": "8",
+    "address": "Đường Châu Thị Hóa, P4 (Đối diện STU)",
+    "time": "Sáng - 17h",
+    "price": "Từ 25k",
+    "review": "Mình hay ăn ở đây, ăn có cơm thêm, sinh viên với giảng viên ăn đông lắm. 25k là no căng, đồ ăn có hơi mặn xíu hoi nhma \năn với cơm là hợp bài. Bún bò ngon nha, quá đậm đà, anh chị chủ người Huế nên đồ ăn chất lượng lắm nha. Bán từ sáng cho đến gần 5h chiều là hết r, ko có bán tối"
+  },
+  {
+    "category": "Món Việt",
+    "name": "cơm tấm Bếp Hương 25k",
+    "district": "8",
+    "address": "280 Hoàng Ngân p16 q8 (kế tiệm hủ tíu cô Tư)",
+    "time": "10h - 20h",
+    "price": "25",
+    "review": "buổi trưa hơi đông, nên đi buổi chiều, bán từ 10h - 20h"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Dì Bảy Lộ đỏ",
+    "district": "8",
+    "address": "Trong chợ Bông Sao",
+    "time": "",
+    "price": "30k",
+    "review": "Đồ chay vị siêu thanh ngọt, dù ít ăn chay vẫn ăn ngon lành.  Nhưng bà chủ hơi tùy hứng, thích thì bán,  không thích thì đi du lịch tứ sứ."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Hủ tiếu, mỳ, nui, bánh canh",
+    "district": "8",
+    "address": "180 Âu Dương Lân P3 Q8",
+    "time": "",
+    "price": "30-60k",
+    "review": "Cô chủ siu cuteeeeee"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm gà Nha Trang Bé Ba",
+    "district": "8",
+    "address": "797A Tạ Quang Bửu, P5, Q8",
+    "time": "",
+    "price": "28-40k",
+    "review": "cơm canh đầy đủ tầm 30k mà ngon ác"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Hủ tiếu xá xíu hoành thánh",
+    "district": "8",
+    "address": "55 đường Phong Phú, Xóm Củi",
+    "time": "",
+    "price": "> 40k/ người",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Xe cơm tấm Long Xuyên sáng",
+    "district": "8",
+    "address": "Nhà thờ Nam Hải, P.4 (Qua Ngã tư TQB- Phạm Hùng bên cạnh Nhà thờ có khu đồ ăn chạy vào nhìn bên phải là thấy), hoặc sau trường Tiểu học Thái Hưng)",
+    "time": "",
+    "price": "30K",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún nước lèo Cà Mau (bún mắm nha cả nhà)",
+    "district": "8",
+    "address": "C5/2 Đường Phạm Hùng, Quận 8",
+    "time": "",
+    "price": "30-45k",
+    "review": "Ngay chỗ rửa xe cặp bên cây xăng Hòa Bình nha cả nhà, tầm 7h tối cô mới dọn ra bán, hôm trước kêu 1 tô 30k mà no ú ụ luôn, hình như cô chú cũng mới lên SG sống nên cũng hiền với dth lắm"
+  },
+  {
+    "category": "Nước",
+    "name": "Hẻm matcha",
+    "district": "8",
+    "address": "83/7 bông sao, phường 5 quận 8",
+    "time": "",
+    "price": ">30k",
+    "review": "Ngon và rất rất thơm mùi matcha lun, nhưng nếu hok quen thì có thể bị say trà"
+  },
+  {
+    "category": "Nước",
+    "name": "Pino Matcha (Bán online trên ins)",
+    "district": "8",
+    "address": "Pick up tại Chung cư Giai Việt",
+    "time": "",
+    "price": "",
+    "review": "Ngon, rẻ và siêu hợp khẩu vị, chủ quán dth"
+  },
+  {
+    "category": "Nước",
+    "name": "Mah Cup",
+    "district": "8",
+    "address": "593D Hưng Phú, P9, Q8",
+    "time": "OFF THỨ 2 9h-21h",
+    "price": "",
+    "review": "quán mới mở mà thành quán guột của tui r á 😛 rcm uống matcha dâu nha mấy ní, 2 anh chủ dth zl"
+  },
+  {
+    "category": "Nước",
+    "name": "Nước sâm bông cúc- Sâm rong biển",
+    "district": "8",
+    "address": "Ngay góc đầu đường Ba Đình (Đi từ cầu Nguyễn Tri Phương hướng về Quận 8, xuống dốc cầu nhìn bên phải là thấy)",
+    "time": "",
+    "price": "10k",
+    "review": "Tui uống trc đó và đc bà chị giới thiệu, RCM sâm bông cúc, nó thanh thanh uống ngon lắm á. Mình mua cho ai uống, ai cũng khen ngon quá, nhờ mình mua suốt. Bán từ trưa tới tối khuya luôn ớ"
+  },
+  {
+    "category": "Ốc",
+    "name": "ỐC 30k",
+    "district": "8",
+    "address": "127 Nguyễn Chế Nghĩa Phường 12 Quận 8",
+    "time": "",
+    "price": ">30k",
+    "review": "quán bình dân , ngon rẻ , siêu nhiều"
+  },
+  {
+    "category": "Trà Sữa",
+    "name": "Trà sữa Mrs Kin",
+    "district": "8",
+    "address": "Đi vào chợ bông sao quẹo phải chạy thẳng là tới",
+    "time": "",
+    "price": "20 - 40k.",
+    "review": "Bả bán nhiều loại quá nhưng Menu siêu kinh khùng gần 40 món. Tui thường uống trái cây nhưng các lattle cũng ngon"
+  },
+  {
+    "category": "Trà Sữa",
+    "name": "Trà sữa Mon",
+    "district": "8",
+    "address": "Ngay cổng ra ĐH Công nghệ Sài Gòn, Đ.Châu Thị Hóa, P.4 (đi từ Cao Lỗ thì từ GS25 chạy xuống nhìn bên phải là thấy)",
+    "time": "",
+    "price": ">10k",
+    "review": "Tui học ở đây nên uống suốt, trà pha hơi bị ngon luôn á, giá thì học sinh sinh viên, tui uống bên này như khách mối, nhớ tên\nluôn. SV ủng hộ hơi bị nhiều, 10đ ko có nhưng. Bán từ sáng tới chiều tối á"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Gạc-Măng-Rê (Đồ ăn vặt: bánh tráng, cá viên,...)",
+    "district": "10",
+    "address": "7/25, Thành Thái, Phường 14, Quận 10",
+    "time": "",
+    "price": "30 - 60k",
+    "review": "Decor theo style xưa"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh tráng trộn Cô Lan",
+    "district": "10",
+    "address": "01 đường 3/2, P11, Q10",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Quán cô Năm chim cút chiên bơ",
+    "district": "10",
+    "address": "54 Đồng Nai, Phường 15",
+    "time": "",
+    "price": "10-35k",
+    "review": "Đi tối hơi đông, chiều thì okie nhe"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Tiệm bán bắp rang bơ",
+    "district": "10",
+    "address": "54 Thành Thái, P.12, Q. 10 (Trước nhà thờ Đồng Tiến)",
+    "time": "",
+    "price": "15k",
+    "review": "Có nhiều vị socola, matcha, nguyên bản,...."
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh tráng trộn",
+    "district": "10",
+    "address": "623/20/33 Đường Cách mạng Tháng 8",
+    "time": "",
+    "price": ">20k",
+    "review": "Bánh tráng của bà tui mua ăn nhiều lần rồi. Ta nói mở bịch bánh ra là nó muốn ăn rồi, có thịt bằm trộn, ăn nó dính lắm. Tui ăn\n1 bịch còn k đã, phải ăn 2- 3 bịch ms chịu, bán chắc tầm tối mng qua là okie. Bữa tui qua là 7h tối á"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh tráng trộn Heo Sữa",
+    "district": "10",
+    "address": "459 Hoà Hảo, Phường 4, Quận 10, Hồ Chí Minh",
+    "time": "mở sau 15h",
+    "price": "35-50k",
+    "review": "Không nhận ck, bánh tráng ngon nhưng nước uống hơi ngọt"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Cút chiên bơ cô Oanh",
+    "district": "10",
+    "address": "212 Tô Hiến Thành, Q10",
+    "time": "",
+    "price": ">22k",
+    "review": ""
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh Khọt Vũng Tàu Khanh",
+    "district": "10",
+    "address": "7 Đồng Nai, Phường 15, Quận 10",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Cafe",
+    "name": "Chốn riêng",
+    "district": "10",
+    "address": "156/7e Tô Hiến Thành P15",
+    "time": "",
+    "price": "<25k",
+    "review": ""
+  },
+  {
+    "category": "Chè",
+    "name": "Chè thái Ý Phương",
+    "district": "10",
+    "address": "382 Đ. Nguyễn Tri Phương, Phường 4, Quận 10",
+    "time": "",
+    "price": "40k",
+    "review": "Quán này cũng nổi, một ly chè đầy ụ nên giá thấy vừa phải"
+  },
+  {
+    "category": "Chè",
+    "name": "Chè mâm Khánh Vy",
+    "district": "10",
+    "address": "Ngay góc chung cư Ngô Gia Tự",
+    "time": "",
+    "price": "7-12k",
+    "review": "bánh flan cũng ngon nha"
+  },
+  {
+    "category": "Chè",
+    "name": "Chè nóng Nhật Tảo",
+    "district": "10",
+    "address": "135 Nhật Tảo, P8, Q10",
+    "time": "19h-2h",
+    "price": "~10k",
+    "review": "nhiều loại chè nóng luôn"
+  },
+  {
+    "category": "Chè",
+    "name": "Chè Thanh Thanh",
+    "district": "10",
+    "address": "142 Cao Thắng, P10, Q10",
+    "time": "",
+    "price": ">30k",
+    "review": "Chè ngon, thanh, ít ngọt, có 2 loại cốt, loại cốt của bánh flan ngon hơn chè thái"
+  },
+  {
+    "category": "Món Âu",
+    "name": "Aussie Meat - Beefsteak",
+    "district": "10",
+    "address": "595/29A3 Cách Mạng Tháng 8, Phường 15, Quận 10",
+    "time": "",
+    "price": "100-340k",
+    "review": "Beef steak vỉa hè, đắt mà ngon , dùng ribeye với tenderloin"
+  },
+  {
+    "category": "Món Chay",
+    "name": "Quán chay Thôi Kệ",
+    "district": "10",
+    "address": "727 Đ. Lê Hồng Phong, Phường 12, Quận 10",
+    "time": "",
+    "price": "> 15k",
+    "review": "Ê chỗ này bao la bạt ngàn đồ chay luôn, bánh bao bánh xèo, mì gói, lẩu,... đủ các thể loại trên trời dưới đất. Mặc dù quán có ăn tại chỗ nhma t thấy không gian nhỏ + nóng, thích hợp take away hơn. Lúc nào cũng đông hết, +1 quán chay rẻ ngon chất lượng cho các mom nha"
+  },
+  {
+    "category": "Món Chay",
+    "name": "Nhà hàng chay Vajra",
+    "district": "10",
+    "address": "711 Đ. Lê Hồng Phong, Phường 12, Quận 10",
+    "time": "",
+    "price": ">50k",
+    "review": "Một chiếc nhà hàng chay mà t siêu thíchhh, từ món ăn đến không gian luôn. Mang danh nhà hàng nhma thiệt ra t thấy giá cả vẫn uci trong tầm giá í. Ncl rec nha"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "OH STYLE  (Gà sốt, tok, ramen gà,…)",
+    "district": "10",
+    "address": "436a/63 3 tháng 2",
+    "time": "",
+    "price": "",
+    "review": "Ngon, rẻ, bị cái đợi lâu"
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Papa Lee Noodles",
+    "district": "10",
+    "address": "7/41/15 Thành Thái",
+    "time": "",
+    "price": "< 30k",
+    "review": ""
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Sủi cảo huy ngân",
+    "district": "10",
+    "address": "538 lý thái tổ quận 10",
+    "time": "",
+    "price": ">40k",
+    "review": "Quán  mì hoành thánh sủi cảo siuuu ngon, cô chị trong quán rất nhiệt tình, nước mì rất thanh và trong mà không bị bột ngọt"
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Khang Dimsum",
+    "district": "10",
+    "address": "200 Nguyễn Tri Phương, P4, Q.10",
+    "time": "",
+    "price": "150 - 250k",
+    "review": ""
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Malatang - Mala Panda",
+    "district": "10",
+    "address": "764, Sư Vạn Hạnh, P12, Q10",
+    "time": "",
+    "price": "70-200k",
+    "review": ""
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Ramen Kimura",
+    "district": "10",
+    "address": "465 Sư Vạn Hạnh",
+    "time": "",
+    "price": "<60k",
+    "review": ""
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Chef Gấu (cơm curry Nhật với thịt heo chiên xù)",
+    "district": "10",
+    "address": "41/28 Đ. Ngô Quyền, Phường 6, Quận 10",
+    "time": "OFF THỨ 3",
+    "price": ">80k",
+    "review": "nên order trên app vì có nhìu mã"
+  },
+  {
+    "category": "Món Thái",
+    "name": "Bún/mì thái",
+    "district": "10",
+    "address": "640 Sư Vạn Hạnh, P12, Q10",
+    "time": "",
+    "price": "42-65k",
+    "review": "Nước dùng đậm đà, không phải nước giống lẩu Thái đâu :))) Cân nhắc vì đông và chỗ ngồi khá nóng bù lại lên món rất nhanh nha"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún bò cô Thu",
+    "district": "10",
+    "address": "463B CMT8, P13, Q10",
+    "time": "",
+    "price": ">35k",
+    "review": "Ngon, đầy đặn, quán lề đường ngồi bàn thấp"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Phở Bi Sắt",
+    "district": "10",
+    "address": "28 Ngô Quyền P8 Q10",
+    "time": "",
+    "price": "45-65k",
+    "review": "sáng bán bth, chiều 16-20g T2-6 hui"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún bò Xưa",
+    "district": "10",
+    "address": "169 Cao Thắng, phường 11, quận 10",
+    "time": "",
+    "price": "35 - 50",
+    "review": "Ngonn lắm á, nhiều chi nhánh, gia truyền mà giữ được giá tốt"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bò Kho Gánh Sài Gòn",
+    "district": "10",
+    "address": "Chung Cư Ngô Gia Tự, Lô H/029 Đ. Sư Vạn Hạnh, P.2",
+    "time": "",
+    "price": "50 - 100k",
+    "review": "cạnh chè mâm Khánh vy"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Hủ tiếu xá xíu A Phú",
+    "district": "10",
+    "address": "236 Hòa Hảo, Phương 2, quận 10",
+    "time": "",
+    "price": "35-50",
+    "review": "Hủ tiếu khô xá xíu ở đây siêu ngon luôn ạ, sạch sẽ, ngon đẹp mắt, chủ dễ thương. Nhưng chỉ bán từ 6-11h sáng."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm tấm Vĩnh Viễn",
+    "district": "10",
+    "address": "227, Vĩnh Viễn, phường 4, quận 10",
+    "time": "",
+    "price": "29-45k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh canh cua cô dung gia truyền",
+    "district": "10",
+    "address": "291 Vĩnh Viễn, P8, Q10",
+    "time": "",
+    "price": "45-48k",
+    "review": "Ngonnnnnnnnn"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bột chiên Nguyễn Kim",
+    "district": "10",
+    "address": "187 Nguyễn Kim, Phường 6, Quận 10, Hồ Chí Minh",
+    "time": "",
+    "price": "30 - 60k",
+    "review": "Mở từ 11h trưa tới 10h tối, thương lắm mới chỉ nha, đông quá tui hông có chỗ ngồi 🥲"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh canh cua Hạnh",
+    "district": "10",
+    "address": "Chung Cư Ngô Gia Tự, Lô F/001 Hoà Hảo, Phường 2, Quận 10",
+    "time": "",
+    "price": "45k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh canh cua",
+    "district": "10",
+    "address": "gần 145 Tô Hiến Thành, q10",
+    "time": "",
+    "price": "30k",
+    "review": "Má ơi, t nói có khi ngon hơn bánh mì Huỳnh Hoa :) Pate và bơ cho rất nhiều, thịt cũng vậy. Đặc biệt pate rất ngon mà giá rẻ vcl. Nhớ k nhầm là 30k j đó, có thể giờ khác BUT NGON VCL"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh canh ghẹ Muối ớt xanh",
+    "district": "10",
+    "address": "484c nguyễn tri phương p9 q10 hcm",
+    "time": "",
+    "price": "80-150",
+    "review": "Giá mắc nhưng chất lượng lắm. Tuỳ size ghẹ giá khác. Nước dùng bánh canh siêu siêu siêu siêu ngon. Nhưng đừng ăn vào cuối ngày vì nước bánh canh sẽ bị mặn hơn (chắc do hâm lại nhiều???)"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún đậu Nón Lá (Gần UEH csB)",
+    "district": "10",
+    "address": "188 Nguyễn Tri Phương, P.4, Quận 10, TP. HCM",
+    "time": "",
+    "price": "25k-60k",
+    "review": "Siêu nhiều, siêu ngon, siêu nóng, siêu giòn, nhân viên siêu dễ thương"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Quán 79 Nem Nướng",
+    "district": "10",
+    "address": "626 Bà Hạt, Phường 6, Quận 10",
+    "time": "",
+    "price": "",
+    "review": "Quán ruột bán từ 11h trưa đến 6-7h tối thui nha, trà đá miễn phí tự phục vụ. Nem nướng, chả giò ở siêu siêu ngon luôn ăn bao năm vị vẫn vậy. Tuyệt đỉnh, rất sạch sẽ"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bò kho",
+    "district": "10",
+    "address": "Quán ngay hẻm đầu tiên trên đường Trần Nhân Tôn, hướng từ Ngô Gia Tự đi vào í (trên gg map đoạn đó hiện tên là Ốc Cẩm)",
+    "time": "",
+    "price": "Đồng giá 50k",
+    "review": "Bò kho ở đây tui thấy rất lạ so với các quán khác quanh SG, nước dùng đậm đặc chứ không phải dạng lỏng nhạt."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún sứa",
+    "district": "10",
+    "address": "416 hoà hảo f5 q10 (nhìn xéo qua chứ không nhớ địa chỉ cụ thể)",
+    "time": "",
+    "price": ">32k",
+    "review": "(hợp với bạn nào khoái nước dùng thanh nhạt, 1 tô chà bá, theo khẩu vị của mình thì thấy nó ngon nma hình như k nhiều người biết, mng đến giải cứu đi ạ chứ mình sợ quán đóng cửa )"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún bò Thành Nội",
+    "district": "10",
+    "address": "606/76 Đ. 3 Tháng 2, Phường 8, Quận 10, Hồ Chí Minh",
+    "time": "",
+    "price": "44-55k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh canh cua Thu Hồng",
+    "district": "10",
+    "address": "88 Nguyễn Lâm, P6, Q10 (nằm trong chợ NTP)",
+    "time": "Sáng tới Trưa",
+    "price": ">60k",
+    "review": "ngon mà đau ví zl huhu"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Quán Ốc 379 Vĩnh Viễn",
+    "district": "10",
+    "address": "379 Vĩnh Viễn, Phường 8, Quận 10",
+    "time": "",
+    "price": "",
+    "review": "Giá khá cao nhưng bù lại ốc tươi, nhiều, size to. Có không gian ngồi máy lạnh và ngoài trời. Lên món siêu nhanh"
+  },
+  {
+    "category": "Nước",
+    "name": "Himaa Matcha",
+    "district": "10",
+    "address": "192/30-32 Ngô Quyền, P8, Q10",
+    "time": "",
+    "price": ">30k",
+    "review": "Matcha Nhật, có nhiều loại dòng trung bình thấp, pha khá ngon"
+  },
+  {
+    "category": "Nước",
+    "name": "Trà đào dầm - chú Tũn",
+    "district": "10",
+    "address": "57/21 Đ. Hồ Thị Kỷ, Phường 1, Quận 10, Hồ Chí Minh",
+    "time": "13h-21h",
+    "price": ">15k",
+    "review": "quầy cam lè nv cam lè á, sữa đào ngon đỉnh nóc nha! ly lớn 1L 30k ha sao á quên rùi"
+  },
+  {
+    "category": "Nước",
+    "name": "Min Tea & Hotdog",
+    "district": "10",
+    "address": "207/35 Đ. 3 Tháng 2, Phường 10, Quận 10, Hồ Chí Minh",
+    "time": "",
+    "price": "30-100k",
+    "review": "Trà sữa đậm trà"
+  },
+  {
+    "category": "Nước",
+    "name": "ALittle Tea",
+    "district": "10",
+    "address": "230 Nguyễn Tri Phương, P4, Q.10",
+    "time": "",
+    "price": "45 - 60k",
+    "review": "đăng ký thành viên được free topping"
+  },
+  {
+    "category": "Trà Sữa",
+    "name": "Trà sữa Phượng Hoàng",
+    "district": "10",
+    "address": "317B Đ. Nguyễn Tri Phương, Phường 5, Quận 10",
+    "time": "10h-22h",
+    "price": ">12k",
+    "review": "Xếp hàng đông nha, sáng trưa chiều gì cũng có hàng để xếp luôn =))) nhiều món và giá bình dân lắm"
+  },
+  {
+    "category": "Trà Sữa",
+    "name": "Trà sữa Băng Thành",
+    "district": "10",
+    "address": "352 Nguyễn Duy Dương, quận 10",
+    "time": "",
+    "price": "",
+    "review": "Đậm trà, mấy anh khiếm khuyết pha í nên siêu rcm ủng hộ ạ"
+  },
+  {
+    "category": "Trà Sữa",
+    "name": "Trà sữa FUTEA Thành Thái",
+    "district": "10",
+    "address": "108 Thành Thái, P12, Q10",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Trà Sữa",
+    "name": "Trà sữa Nhà Pao's",
+    "district": "10",
+    "address": "513 CMT8, P13, Q10",
+    "time": "",
+    "price": "",
+    "review": "Trà sữa pha máy đậm vị"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Nem chua rán Ba Bêu",
+    "district": "11",
+    "address": "57 Tân Khai, Phường 7, Quận 11",
+    "time": "",
+    "price": "> 40k",
+    "review": "có trên mấy app giao hàng"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Ăn vặt Sapinkie",
+    "district": "11",
+    "address": "103/18 Thái Phiên, Phường 1, Quận 11",
+    "time": "",
+    "price": "50 - 100k",
+    "review": "có trên shopeefood"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Cơm cháy chà bông",
+    "district": "11",
+    "address": "Gần ngay trước Ministop Phú Thọ - Hàn Hải Nguyên",
+    "time": "16h-20h",
+    "price": "15- 20k",
+    "review": "H ở xa ít ghé nhưng mà thèm là mua liền, bth bán cho khách cũng nhìu ăn no lắm á. Nhìn bắt mắt nữa. Bán từ 4h chiều tới 8h tối á."
+  },
+  {
+    "category": "Món Âu",
+    "name": "Pizza vỉa hè",
+    "district": "11",
+    "address": "3C Đ. Bình Thới, Phường 11, Quận 11, Hồ Chí Minh",
+    "time": "Chiều tới tối",
+    "price": "50-150k",
+    "review": "nên đi sớm để đầy đủ topping nha, đi trễ là thiếu nhiều lắm"
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Sủi cảo Ngọc Ý",
+    "district": "11",
+    "address": "187 Hà Tôn Quyền, P17, Q.11",
+    "time": "",
+    "price": "60 - 150k",
+    "review": ""
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Há cảo Hùng Ký",
+    "district": "11",
+    "address": "312 Lạc Long Quân, P5, Q11 (phía ngoài chung cư 312)",
+    "time": "Sáng - 12h",
+    "price": "42 - 70k",
+    "review": "Ko chuyển khoản một trong hai anh chủ có thái độ hơi khó chịu nên cân nhắc nha"
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Hi Sushi",
+    "district": "11",
+    "address": "592/1C Lạc Long Quân, P5, Q11",
+    "time": "",
+    "price": ">100k",
+    "review": "với mình thì khá rẻ so với chất lượng và lượng đồ ăn á, nước cũng khá ngon"
+  },
+  {
+    "category": "Món Việt",
+    "name": "mì xào phá lấu a tèo",
+    "district": "11",
+    "address": "230 bình thới q11",
+    "time": "",
+    "price": "<50",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Quán bún mọc Cô Phương",
+    "district": "11",
+    "address": "423/30 Lạc Long Quân, Phường 5, Quận 11",
+    "time": "",
+    "price": "40k",
+    "review": "Đợt đó tui ăn vs chị. Thấy ăn cũng okiela phết. Nó nhìu topping với lại nước dùng cũng khá là ngon"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún bò cây nho",
+    "district": "11",
+    "address": "343G Lạc Long Quân, P5, Q.11",
+    "time": "",
+    "price": "40 - 60k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bò né Zin Zin",
+    "district": "11",
+    "address": "242/18 Đ. Hàn Hải Nguyên, Phường 10, Quận 11",
+    "time": "",
+    "price": "35 - 55k",
+    "review": "chỉ bán tới 12h trưa"
+  },
+  {
+    "category": "Nước",
+    "name": "Sinh tố nước ép",
+    "district": "11",
+    "address": "Nằm trên đường Công Chúa Ngọc Hân quận 11. Trên gg địa chỉ là nằm ở đầu hẻm 80 Lãnh Binh Thăng",
+    "time": "",
+    "price": "Từ 10k",
+    "review": "Sốc vì lần đầu mình mua 2 ly sinh tố không nói size gì xong các bạn lấy size nhỏ nhất của quán (hình như 500ml). Kiểu chuẩn bị tâm lý chuyển khoản chắc 40 50k mà các bạn nvien nói 2 ly 20k t sốc quá trời sốc. Sinh tố ngon nha. Tuỳ size tuỳ loại quả có giá khác nhau. Mình chỉ hay uống sinh tốt dừa nên ly 10k 1 lần là quá đủ rồi"
+  },
+  {
+    "category": "Nước",
+    "name": "Trà đào dầm Chu Trang",
+    "district": "11",
+    "address": "22E 100 Bình Thới, Phường 14, Quận 11, Hồ Chí Minh",
+    "time": "",
+    "price": ">20",
+    "review": "Chỗ này best seller trà đào dầm 🥹  trà mãng cầu cũng ngoan toẹt. Nói chung là ở đây bán nhiều loại trà trái cây lúm 😍"
+  },
+  {
+    "category": "Nước",
+    "name": "Hồng trà Dì Anh",
+    "district": "11",
+    "address": "70 Đường Số 5 - Cư xá Bình Thới, Phường 8, Q11",
+    "time": "",
+    "price": ">15k",
+    "review": ""
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Góc Ăn Vặt",
+    "district": "12",
+    "address": "GÓC ĂN VẶT TRƯỜNG CHINH, Đ.DD4, Tân Hưng Thuận, Q12",
+    "time": "",
+    "price": "20ka - 169ka đổ lại",
+    "review": "Best seller : DỪA DẦM HẢI PHÒNG , Lẩu tokboki ramen nch tất cả món ăn vặt đều giá bình dân ổn và có cả lẩu và nướng nhé cả nhà hjhj"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún bò canh trường Đh Lao động",
+    "district": "12",
+    "address": "Mình k nhớ rõ địa chỉ, nma nó nằm trong hẻm cạnh trường Đh Lao động, trước hẻm có tiệm bán tráng, rẽ vào tầm 100m bên trái sẽ có tiệm bún bò của 1 anh bán cạnh tiệm trà sữa 1995",
+    "time": "bán từ sáng đến khi hết",
+    "price": "25-30k",
+    "review": "tô bún chất lượng, gọi 25k thôi là đã ứ hự rồi, có lẽ là quán ruột của sinh viên xung quanh trường"
+  },
+  {
+    "category": "Bánh",
+    "name": "tiệm bánh GoGo House",
+    "district": "Bình Chánh",
+    "address": "F1/57H đường Quách Điêu,Vĩnh Lộc A, Huyện Bình Chánh",
+    "time": "",
+    "price": "50<",
+    "review": "bánh siêu rẻ mà chất lượng, nhân viên với chủ quán cũng dêz thương lắmm"
+  },
+  {
+    "category": "Cafe",
+    "name": "Chatte Milk Tea & Coffee",
+    "district": "Bình Chánh",
+    "address": "Đối diện cổng 1 bệnh viện Bình Chánh (Quán ở bên chung cư, search tên trên google map là coá)",
+    "time": "",
+    "price": "25-50k",
+    "review": "Quán k lớn lắm nhưng được cái nước siêu siêu ngon với rẻ, cô chú ở quán dễ thương lắm. Đôi lúc quán đông nên cô chú làm hơi chậm xíu có gì mấy bạn thông cảm nhoé"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Noodle Home",
+    "district": "Bình Chánh",
+    "address": "38-40 Đường Số 6, Ấp 4, Bình Hưng, Bình Chánh",
+    "time": "",
+    "price": "30-65, lẩu 100-300",
+    "review": "thấy lẩu oke nhất, ko bị quá mặt chua thanh ngọt dịu"
+  },
+  {
+    "category": "Bánh",
+    "name": "Quán bánh tiêu, bánh bao chiên",
+    "district": "Bình Chánh",
+    "address": "C3/21 Phạm Hùng, Bình Hưng (Trước nhà thuốc Minh Hiếu 1)",
+    "time": "Trưa tới Tối",
+    "price": ">200k",
+    "review": "Có lần bạn dẫn đi mua, ăn ngon nha, bạn tui hay ăn bánh bao chiên, còn tui thích ăn bánh tiêu ở đây, ngon lắm nha rồi có bánh đùi gà tẩm đường cũng ngon lắm á nha, giá cũng khá okie nữa, nhìu loại bánh chiên ăn ngon nha (Bán từ tầm trưa đến chiều tối á mng)"
+  },
+  {
+    "category": "Cafe",
+    "name": "An Viên Coffee",
+    "district": "Bình Dương",
+    "address": "Đ. Nguyễn Du, Đông Hoà, Dĩ An, Bình Dương",
+    "time": "Cả ngày",
+    "price": "~25k",
+    "review": "Giá cả hợp lý cho quán 24/24. Nhân viên thân thiện, hương vị nước cũng ok lắm á. Ngồi ngoài mát mẻ mà không bị muỗi cắn."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Nui chiên, Bột chiên",
+    "district": "Bình Dương",
+    "address": "43 Tân Lập, Đông Hoà, Dĩ An",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún Đậu Mắm Tôm Bình Huy",
+    "district": "Bình Dương",
+    "address": "72/6 Tô Vĩnh Diện, Tan Hoa, Dĩ An, Bình Dương",
+    "time": "",
+    "price": "~40k/ người",
+    "review": "Làm món rất nhanh. Mẹt ra nóng hổi, đồ ăn đầy đặn, 2 đứa ăn mà no căng luôn. Giá rẻ nữa, mẹt 2 người có 80k"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh tráng chiên",
+    "district": "Bình Tân",
+    "address": "Đường Tên lửa. Quán Út Hiền",
+    "time": "",
+    "price": "Nhiều giá",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm gà Phan Anh",
+    "district": "Bình Tân",
+    "address": "121 Phan Anh, P. Bình Trị Đông , Quận Bình Tân , TP. HCM",
+    "time": "",
+    "price": "30-35",
+    "review": "Quán có bảng hiểu chữ vàng nền đỏ do bảng để gốc hơi khuất mn để ý nha, rcm cơm gà + trứng chiên lòng đào"
+  },
+  {
+    "category": "Nước",
+    "name": "Papa Cafe",
+    "district": "Bình Tân",
+    "address": "115 Đ. Lê Văn Quới, Bình Trị Đông, Bình Tân\nhttps://maps.app.goo.gl/9x8oK8p6RQmK9mSTA",
+    "time": "",
+    "price": "~35k",
+    "review": "Đi ngang gần nên tấp đại vào thôi nhưng bị bất ngờ í. Giá rẻ lắm, full topping như này mà có 35k mà mùi thơm không bị hoá học lắm đâu. Đã thế 2 anh chỉ chủ nhiệt tình cực luôn 😭🫶"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Hột zịt lộn , cút xào me",
+    "district": "Bình Thạnh",
+    "address": "160 Bùi Đình Tuý ( đầu hẻm)",
+    "time": "",
+    "price": ">9k",
+    "review": "muôi tiêu ở đây ngon ẻ chải , thề thử đi ae"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh tráng trộn dì Nguyên",
+    "district": "Bình Thạnh",
+    "address": "52 Bùi Đình Tuý, P.12, Q.Bình Thạnh",
+    "time": "",
+    "price": ">=20k",
+    "review": "rcm bánh tráng muối tỏi của dì trộn, nó ngon mà cái nách giựt giựt luôn á"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "bánh tráng nướng, khoai chuối chiên  Cô Hà",
+    "district": "Bình Thạnh",
+    "address": "hẻm 354 phan văn trị phường 11",
+    "time": "16h-20h",
+    "price": "15-25",
+    "review": "bán từ 4h đến 8,9h ăn là nghiện ( bán mang về)"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh tráng nướng mắm ruốc Phan Rang",
+    "district": "Bình Thạnh",
+    "address": "167 Đặng Thùy Trâm, Bình Thạnh",
+    "time": "14h-23h",
+    "price": "",
+    "review": "ăn tại quán sẽ mau hơn nha, nếu mua mang về thì có thể đợi hoặc đặt trước qua số đt quán: 0382601977"
+  },
+  {
+    "category": "Bánh",
+    "name": "Nhạt & sourdough",
+    "district": "Bình Thạnh",
+    "address": "45/7/1 (31/8) Nguyễn Văn Lạc, P.21",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Cafe",
+    "name": "WE's Corner Coffee",
+    "district": "Bình Thạnh",
+    "address": "226 Nơ Trang Long, Bình Thạnh",
+    "time": "",
+    "price": "< 50k",
+    "review": "cookie siêu đẹp custom theo yêu cầu, quán cà phê nhiều không gian (thích hợp đi nhóm đông, và cả 2 mình, 1 mình)"
+  },
+  {
+    "category": "Cafe",
+    "name": "Haru Cottage",
+    "district": "Bình Thạnh",
+    "address": "15/10 Nguyễn Huy Tưởng, Phường 7, Bình Thạnh",
+    "time": "",
+    "price": "40 - 150k",
+    "review": "chi nhánh khác của Haru Cafe, không gian thoáng, rộng hơn với có workshop làm gốm"
+  },
+  {
+    "category": "Cafe",
+    "name": "Danshaku Cafe (soda kem, mấy món tráng miệng Nhật, có đồ mặn)",
+    "district": "Bình Thạnh",
+    "address": "Tầng 3, 40/19 Phạm Viết Chánh, phường 19, Q.Bình Thạnh",
+    "time": "OFF THỨ 2 T3-T6: 10h-22h T7, CN: 8h-18h",
+    "price": "nhiều giá",
+    "review": "nghỉ thứ 2, thứ 3 - 6 10-22h, t7 cn 8-18h"
+  },
+  {
+    "category": "Cafe",
+    "name": "DingDing cafe",
+    "district": "Bình Thạnh",
+    "address": "Hẻm 23, Lê Văn Duyệt, Phường 1, Bình Thạnh",
+    "time": "",
+    "price": ">30",
+    "review": "không gian quán khá nhỏ, có tầm 4-5 bàn thui, nhưng mà khá chill á\ncà phê ở đây có khá nhiều loại, mọi ng có thể chọn uống robusta hoặc arabica hoặc blend đc luôn"
+  },
+  {
+    "category": "Cafe",
+    "name": "Nhâm II",
+    "district": "Bình Thạnh",
+    "address": "195/10/2 Đ. Điện Biên Phủ, Phường 2, Bình Thạnh",
+    "time": "",
+    "price": "Từ 45-85k",
+    "review": "Thức uống tùy khẩu vị nè, bánh ngon, không gian sống ảo đoẹp. Được mang máy ảnh nếu có. Tầng dưới mát hơn tầng trên, quán dùng ánh mặt trời nhiều"
+  },
+  {
+    "category": "Cafe",
+    "name": "Nhà Tạo Cafe",
+    "district": "Bình Thạnh",
+    "address": "52g Vũ Huy Tuấn, phường 1, Bình Thạnh",
+    "time": "",
+    "price": "35k-60k",
+    "review": "quán hơi nhỏ, trong nhà (có máy lạnh), ngoài sân có cây cỏ nên thoáng mát, vibe quán kiểu vintage, dễ chịu, nhân viên quán dễ thương, nước ngon, nhưng phải đậu xe bên phía chung cư đối diện quán"
+  },
+  {
+    "category": "Cafe",
+    "name": "Pờ cafe (cái bánh khoai lang matcha ngon)",
+    "district": "Bình Thạnh",
+    "address": "193/16 Bà Hạt, P.9",
+    "time": "",
+    "price": "từ 35.000",
+    "review": "Bình thường mình hay ăn tô 40k không giò. Cá nhân mình thấy khẩu phần nhiều nhe, kiểu sức ăn mình cũng cũng gọi là í mà ăn thấy no với lâu hết lắm, 3 loại chả cực kỳ ngon, tôi iu chỗ này vcl. Ngày rằm với ngày ăn chay thì quán sẽ hong bán. Không gian quán vừa làm lại, có hơi hẹp xíu nhưng mà mát hơn trước nhìu òi, mng chạy vô sẽ được hướng dẫn đậu xe này kia luôn. Mỡ nổi cũng khá oke nhưng mà nếu đi trễ tầm 7-8h thì hết nho"
+  },
+  {
+    "category": "Lẩu",
+    "name": "Lẩu Sa Chuỷ",
+    "district": "Bình Thạnh",
+    "address": "11 Thích Quảng Đức",
+    "time": "",
+    "price": "Lẩu gọi món",
+    "review": "Này là quán theo style Hong Kong nên là lẩu Hoa nha. Món rẻ và chất lượng phù hợp giá tiền. Thỉnh thoảng chọn địa điểm này đi ăn nói chuyện với bạn bè cũng ổn"
+  },
+  {
+    "category": "Món Âu",
+    "name": "Ba hí sài gòn (burger,...)",
+    "district": "Bình Thạnh",
+    "address": "93 Vạn Kiếp, P.3 Bình Thạnh",
+    "time": "",
+    "price": ">45k",
+    "review": "gọi sốt honey garlic, gọi sốt honey garlic, gọi sốt honey garlic. cái gì quan trọng nhắc 3 lần!!"
+  },
+  {
+    "category": "Món Âu",
+    "name": "Le Petit Resto'",
+    "district": "Bình Thạnh",
+    "address": "26/18B Lê Văn Duyệt, Phường 1, Bình Thạnh, Hồ Chí Minh",
+    "time": "11h-21h",
+    "price": "100-200k/ng",
+    "review": "Đồ ăn siêu chất lượng ngol vãi"
+  },
+  {
+    "category": "Món Âu",
+    "name": "Mr.Saigon Kitchen & Drinks",
+    "district": "Bình Thạnh",
+    "address": "157/36 Nguyễn Gia Trí, Phường 25, Bình Thạnh",
+    "time": "Giá dao động mỗi người 200-300N",
+    "price": "9h-23h",
+    "review": "Quán có không gian sang trọng, decor đẹp và huyền bí, nhiều góc chụp ảnh xịn. Có cả khu chung lẫn phòng riêng yên tĩnh, riêng tư, rất phù hợp cho hẹn hò, sinh nhật, kỷ niệm cặp đôi.\nĐồ ăn ngon, chất lượng ổn định, hợp khẩu vị, giá cả hợp lý. Nhân viên nhiệt tình, hỗ trợ tốt, đặc biệt hỗ trợ chụp ảnh đẹp cho khách.\nĐánh giá: 5⭐️"
+  },
+  {
+    "category": "Món Chay",
+    "name": "Lạc - Buffet chay lẩu nấm",
+    "district": "Bình Thạnh",
+    "address": "213 Đặng thùy Trâm, P13, Bình Thạnh",
+    "time": "",
+    "price": "",
+    "review": "Buffet lẩu chay, có gọi thêm topping mặn"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Kaiqua - Mì cay khô Hàn Quốc",
+    "district": "Bình Thạnh",
+    "address": "60/8 Ung Văn Khiêm, Phường 25, Bình Thạnh",
+    "time": "",
+    "price": "60k",
+    "review": ""
+  },
+  {
+    "category": "Món Hàn",
+    "name": "gà rán oppa chicken",
+    "district": "Bình Thạnh",
+    "address": "15 Ung Văn Khiêm, Bình Thạnh",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Chicken Man",
+    "district": "Bình Thạnh",
+    "address": "45 Võ Oanh, Phường 25, Bình Thạnh, Hồ Chí Minh",
+    "time": "",
+    "price": ">100k",
+    "review": "Mì lạnh siêu ngon, gà rán ngoài giòn trong mọng nước, phần ăn khá nhiều nên đi 2 người trở lên"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Checho Chicken",
+    "district": "Bình Thạnh",
+    "address": "69/47 Nguyễn Gia Trí, Phường 25, Quận Bình Thạnh",
+    "time": "15h-2h sáng",
+    "price": ">18k",
+    "review": "Quán bán từ 3h chiều tới 2h sáng ăn khuya ngon lắm:> 18k mua dc 1 miếng gà mà ăn no thì 35k hộp cơm 2 miếng với salad gất ngon"
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Sushi zá ổn - Sushi Tí",
+    "district": "Bình Thạnh",
+    "address": "41 Huỳnh Tịnh Của, P.19",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Sushi Ba",
+    "district": "Bình Thạnh",
+    "address": "3 Nguyễn Công Trứ, Phường 19, Bình Thạnh, Hồ Chí Minh",
+    "time": "",
+    "price": "100-200k/ng",
+    "review": "Bán sushi viên tự chọn vào chiều tối siêu ngon siêu rẻ, trưa chỉ có gọi món menu, quán nhỏ"
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Fukatsu",
+    "district": "Bình Thạnh",
+    "address": "45D/5 Đường D5, Phường 25, Bình Thạnh, Hồ Chí Minh",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Tino - Sushi & Yaki",
+    "district": "Bình Thạnh",
+    "address": "430/79b điện biên phủ p17 bình thạnh",
+    "time": "",
+    "price": "40-mấy chem",
+    "review": "quán núp hẻm, giá khom rẻ lắm nhưng mà siêu ngon trời ơi. cô chú dth lắm luôn, buổi trưa từ 14g-16g quán nghỉ trưa còn lại mở cửa sáng tối nha"
+  },
+  {
+    "category": "Món Nhật",
+    "name": "AOYAMA",
+    "district": "Bình Thạnh",
+    "address": "1H Mê Linh, Phường 19",
+    "time": "",
+    "price": ">150k/món",
+    "review": "món nhật siêu ngon"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh mì chảo",
+    "district": "Bình Thạnh",
+    "address": "208 Chu Văn An",
+    "time": "",
+    "price": "<38k",
+    "review": "must try sốt bơ tỏi"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún riêu",
+    "district": "Bình Thạnh",
+    "address": "Kế bên quán mì Sủi cảo 315 Nơ Trang long, P13, BT",
+    "time": "Chỉ bán Sáng",
+    "price": ">25k",
+    "review": "Bán buổi sáng, quán lề đường ngay con hẻm"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh mì chảo",
+    "district": "Bình Thạnh",
+    "address": "179 Phan Chu Trinh, P13, Bình Thạnh",
+    "time": "",
+    "price": "30-60k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Xôi Cậu Bảo",
+    "district": "Bình Thạnh",
+    "address": "214/4A Vạn Kiếp, Phường 3, Quận Bình Thạnh",
+    "time": "",
+    "price": "35-55",
+    "review": "Chỉ bán mang đi, trưa lừoi nấu ord trên mấy app rẻ cực"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh cuốn Hạnh Phúc",
+    "district": "Bình Thạnh",
+    "address": "146 Nguyễn Gia Trí, P. 25, Q. Bình Thạnh",
+    "time": "",
+    "price": "25-30k",
+    "review": "Bánh cuốn trứng ngon nha, nước chấm cũng okie"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Chảo Bánh Mì",
+    "district": "Bình Thạnh",
+    "address": "47/24/33 Bùi Đình Túy P24",
+    "time": "",
+    "price": "~38k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún riêu Khoa Cua",
+    "district": "Bình Thạnh",
+    "address": "168/38D Nguyễn Gia Trí p25",
+    "time": "",
+    "price": "32k",
+    "review": "ngon nhé. gọi phần huyết thêm được nhiều huyết lắm."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún riêu Trang Kang",
+    "district": "Bình Thạnh",
+    "address": "40A Nguyễn Gia Trí, P. 25, Bình Thạnh, TP. HCM",
+    "time": "",
+    "price": "35k - 60k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún Bò Khánh Ngọc",
+    "district": "Bình Thạnh",
+    "address": "27/49 Điện Biên Phủ, Phường 2, Bình Thạnh",
+    "time": "",
+    "price": ">35k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Mì Quảng D5",
+    "district": "Bình Thạnh",
+    "address": "19/16 D5, bình thạnh",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Xôi Ngọc - Vạn Kiếp",
+    "district": "Bình Thạnh",
+    "address": "101 Vạn Kiếp, Phường 1, Bình Thạnh, Hồ Chí Minh",
+    "time": "",
+    "price": "25-45k",
+    "review": "No điênnnn"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Thái Sumo Lẩu cá viên",
+    "district": "Bình Thạnh",
+    "address": "44 D5, Phường 25, Bình Thạnh",
+    "time": "Mở cửa từ 10:00–22:00.",
+    "price": "Giá từ 100.000-200.000N/người",
+    "review": "Không gian rộng rãi, máy lạnh mát, giá khá sinh viên. Combo và topping đa dạng, nguyên liệu tươi, lẩu Tứ Xuyên cay thơm được rcm, quầy nước chấm tự pha là điểm cộng lớn. Có nhiều chương trình khuyến mãi hấp dẫn như topping đồng giá, tặng bào ngư, kem, upsize thịt và tích điểm quà tặng. Đi nhóm ăn khá no, chi phí mỗi người hợp lý. Nhân viên nhanh nhẹn, nhiệt tình. Tổng thể: quán ổn, đáng thử."
+  },
+  {
+    "category": "Nước",
+    "name": "Cà phê Tớ 1438",
+    "district": "Bình Thạnh",
+    "address": "167 Nguyễn Văn Thương Bình Thạnh",
+    "time": "",
+    "price": "20-40",
+    "review": ""
+  },
+  {
+    "category": "Nước",
+    "name": "Colli Berry",
+    "district": "Bình Thạnh",
+    "address": "69/38/19 Nguyễn Gia Trí, Phường 25, Bình Thạnh",
+    "time": "",
+    "price": "25 - 70k",
+    "review": "có mí món về dâu dâu siêu tươi siêu ngon tại chủ quán ng đà lạt nhà trồng dâu😋"
+  },
+  {
+    "category": "Nướng",
+    "name": "BÒ SỐT HÀU -YORI",
+    "district": "Bình Thạnh",
+    "address": "113a Đ. Phan Văn Trị, Phường 14, Bình Thạnh",
+    "time": "",
+    "price": "~100k",
+    "review": "Thấy quán hơi vắng nên không kì vọng nhiều nhưng đồ ăn ngon bất ngờ nha. Mình có gọi một phần bò sốt hàu 2 người ăn, hàu không tanh lắm còn bò 2 đứa để trên lò lâu mà cũng không bị dai nè. Giá cả hợp lý nha"
+  },
+  {
+    "category": "Nướng",
+    "name": "Quán nướng Bohasa",
+    "district": "Bình Thạnh",
+    "address": "317 Điện Biên Phủ",
+    "time": "",
+    "price": "<100k<300k",
+    "review": "View xịn"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh flan Bình Thuận - sữa chua túi, rau câu dừa",
+    "district": "Bình Thạnh",
+    "address": "64/4 Võ Oanh, Phường 25, Bình Thạnh",
+    "time": "",
+    "price": "<10k/1cái",
+    "review": "không gian thì hong đặc biệt lắm, quán ruột của mấy SV gần đây. giờ cao điểm sẽ khá đông nhưng ra món nhanh. quan trọng là ngon, must try plan truyền thống - cacao - matcha -rau câu dừa - sữa chua túi"
+  },
+  {
+    "category": "Bánh",
+    "name": "Mee Bánh",
+    "district": "Bình Thạnh",
+    "address": "38d Trường Sa, Phường 17, Bình Thạnh, Hồ Chí Minh (xe bánh nằm lề đường á)",
+    "time": "18h,19h đến hết",
+    "price": "",
+    "review": "Xe bánh nhỏ bán lề đường thoi nhma nó siu ngon, cốt ladyfinger, trái cây xịn luôn á quý vị. Ko phải seeding, mình ngoi lên review cho mn vì muốn quán ruột hổng bị dẹp tiệm :(((  (60k/1 phần tiramisu), mn trước khi tới thì nhắn page fb dặn giữ bánh trước nhoa. Mình thử gần full cái menu nhma chưa thấy cái nào dở hết :))) rcm bánh dâu với xoài chanh dây nha ❤ (mn nhắn page vị bánh trước khi tới để hổng bị hết nha)"
+  },
+  {
+    "category": "Chè",
+    "name": "Chè An (chè dừa non lá nếp)",
+    "district": "Bình Thạnh",
+    "address": "64/20 Võ Oanh, Bình Thạnh",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Chè",
+    "name": "Tiệm chè cô Tư",
+    "district": "Bình Thạnh",
+    "address": "Nguyễn Gia Trí, Bình Thạnh ( mở sau 8h)",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Kimpap joy",
+    "district": "Bình Thạnh",
+    "address": "758/19 Xô Viết Nghệ Tĩnh, P. 25, Bình Thạnh",
+    "time": "",
+    "price": "70/1ng no lun",
+    "review": ""
+  },
+  {
+    "category": "Món Thái",
+    "name": "Hẻm Thái, Hẻm Kitchen (Bếp Hẻm)",
+    "district": "Bình Thạnh",
+    "address": "157/36 Nguyễn Gia Trí",
+    "time": "Quán mở từ 10:00–21:00 (có nghỉ trưa).",
+    "price": "Giá từ 100.000-200.000₫/người",
+    "review": "Giá cả “hạt dẻ”, phù hợp sinh viên và dân văn phòng. Quán nằm trong hẻm nhỏ, dễ tìm, không gian gọn gàng, sạch sẽ, ấm cúng nhưng hơi nhỏ, giờ cao điểm cuối tuần thường đông nên nên đặt bàn trước.\nĐiểm cộng lớn là đồ ăn chất lượng, trình bày đẹp, hương vị Thái rõ nét, đa phần dễ ăn với người Việt. Các món được đánh giá cao gồm Pad Thái (món signature), Xôi xoài, Gỏi đu đủ ba khía, Lẩu Thái, Nạc giòn nướng Thái. Cơm không quá nổi bật nhưng ăn kèm vẫn ổn.\nDịch vụ nhìn chung ổn, bảo vệ rất nhiệt tình, dễ thương; nhân viên phục vụ đúng việc. Menu được tinh gọn, có hình minh hoạ, dễ gọi món."
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Cút lộn chiên giòn bơ tỏi cô Phúc",
+    "district": "Gò Vấp",
+    "address": "91 Nguyễn Oanh",
+    "time": "",
+    "price": "20-30k tùy món",
+    "review": "(ăn cuốn lắm, thử đi mọi người, 1 phần cũng gẻ), chỗ này cũng 2 -3 quán, có thể thử xem ở đâu hợp hơn"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Chuối chiên Cô Chi",
+    "district": "Gò Vấp",
+    "address": "1026 Lê Đức Thọ, phường 15, Gò Vấp",
+    "time": "8h-17h",
+    "price": "9k",
+    "review": "Tui với mẹ tui hay ăn chuối chiên chỗ này, ngon lắm nha mấy bà, chuối ko bị ngấm dầu, có nước cốt dừa và đậu xanh nên thơm lắm"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh flan",
+    "district": "Gò Vấp",
+    "address": "102/3 Lê Văn Thọ, P11",
+    "time": "17h-21h",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Cafe",
+    "name": "6 Bis Coffee",
+    "district": "Gò Vấp",
+    "address": "6 Đ. Phạm Văn Đồng, Phường 3, Gò Vấp, Hồ Chí Minh",
+    "time": "",
+    "price": "~25k",
+    "review": "View đẹp, quán xinh và yên tĩnh, ngồi tâm sự với bạn rất thích, rất chill. Đồ uống ngon, nhân viên thân thiện. Có điều quán hơi khó kiếm xíu á"
+  },
+  {
+    "category": "Cafe",
+    "name": "Cafe và Trà Hẻm 123",
+    "district": "Gò Vấp",
+    "address": "123/19 Đ. Số 2, Phường 16, Gò Vấp",
+    "time": "",
+    "price": "~35k",
+    "review": "Quán lowkey chill lắm, nhân viên nhiệt tình, nước ngon (matcha thơm béo, khoai môn latte cũng dịu lắm) và giá hợp lý."
+  },
+  {
+    "category": "Chè",
+    "name": "Chè nhà đậu",
+    "district": "Gò Vấp",
+    "address": "620 Lê Đức Thọ, phường 15, Gò Vấp",
+    "time": "",
+    "price": "20-50k",
+    "review": "Đối diện trường mầm non Đức Tuấn, bánh flan ngon"
+  },
+  {
+    "category": "Chè",
+    "name": "Chè 476",
+    "district": "Gò Vấp",
+    "address": "476 Nguyễn Thái Sơn, Phường 5, Quận Gò Vấp",
+    "time": "11h - 00h00",
+    "price": ">23k",
+    "review": "Nhiều loại chè lắm, rất yummy"
+  },
+  {
+    "category": "Lẩu",
+    "name": "Lẩu cá 69k",
+    "district": "Gò Vấp",
+    "address": "689 Nguyễn Kiệm",
+    "time": "",
+    "price": "<79k",
+    "review": "Xứng đáng đồng tiền"
+  },
+  {
+    "category": "Món Chay",
+    "name": "Cơm chay 15k",
+    "district": "Gò Vấp",
+    "address": "Đối diện Ways 66 Lê Lợi",
+    "time": "10h-20h",
+    "price": ">=15k",
+    "review": "Cơm chay ngon cơm thêm miễn phí no lâu cho sinh viên ngoài ra còn đủ loại món nước chay, chiều có lẩu chay"
+  },
+  {
+    "category": "Món Chay",
+    "name": "Cơm chay Diệu Vy",
+    "district": "Gò Vấp",
+    "address": "316 Phan Huy Ích, Phường 12, Gò Vấp, Hồ Chí Minh",
+    "time": "",
+    "price": "~20k",
+    "review": "Cực mê đồ ăn ở đây, làm vừa miệng (chỉ 1 số món hơi ngọt tí thôi) rẻ và nhiều. Trong 3 món nước thì siêu recommended mì quảng, rất đậm vị luôn á 😋 không gian quán hơi nhỏ nên hơi nóng xíu còn nhân viên thì dễ thương và nhiệt tình khỏi bàn luôn!"
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Dimsum Thiên Ý",
+    "district": "Gò Vấp",
+    "address": "965/54 Quang Trung p14",
+    "time": "",
+    "price": "35 - 39",
+    "review": "đi mấy lần rồi á, ngon lắm í. có cả menu nước nữa. trà trái cây topping ê hề"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Nem nướng Quảng Nam Tam Kì",
+    "district": "Gò Vấp",
+    "address": "282 Nguyễn Thái Sơn",
+    "time": "",
+    "price": "< 45k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Lươn Ta - Chuẩn Vị Xứ Nghệ - Phạm Huy Thông",
+    "district": "Gò Vấp",
+    "address": "44 Phạm Huy Thông, P. 7, Gò Vấp, TP. HCM.",
+    "time": "",
+    "price": ">45k",
+    "review": "Miến lươn siu ngonnn ,chủ dễ thương lúm mn"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh ướt chồng dĩa Cô Út",
+    "district": "Gò Vấp",
+    "address": "710/2 Phan Văn Trị",
+    "time": "",
+    "price": ">100k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún đậu 18",
+    "district": "Gò Vấp",
+    "address": "40/35 Lê Thị Hồng, Phường 1, Gò Vấp",
+    "time": "",
+    "price": ">20k",
+    "review": "Hơi ít rau nhưng rẻ"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún đậu phố gầm cầu",
+    "district": "Gò Vấp",
+    "address": "563 Đ. Nguyễn Văn Khối, Phường 8, Gò Vấp",
+    "time": "",
+    "price": ">30k",
+    "review": "Quán đông , giá rẻ và ngon nhiều đồ ăn nữa , giá cá hợp lí nha quý đạo hữu.Ngon nhứt những quán mình từng ăn"
+  },
+  {
+    "category": "Món Việt",
+    "name": "QUÁN NHẤT PHƯƠNG",
+    "district": "Gò Vấp",
+    "address": "338 Phan Huy Ích, Phường 12, Gò Vấp, Hồ Chí Minh",
+    "time": "",
+    "price": "~37k",
+    "review": "Ta nói nó ngon mà nói dịuuuuuu 😍 bún mắm với cả bánh canh ở đây đều ngon nha (bún mắm #1), giá cả hợp lí nè. Phải nói là ra ăn moãi thoaiiii"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún riêu, bánh canh, bánh đa (Cua) Cô Hoa",
+    "district": "Gò Vấp",
+    "address": "Đầu hẻm 752 Phạm Văn Bạch, Phường 15 Gò Vấp",
+    "time": "",
+    "price": ">100k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún / Cháo/ Gỏi măng gà & vịt",
+    "district": "Gò Vấp",
+    "address": "409 Nguyễn Oanh,P17, Quận Gò Vấp",
+    "time": "",
+    "price": "30k<",
+    "review": "vịt ngon lắm mom ơi, nước chắm ngon lắmmm"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún riêu ốc",
+    "district": "Gò Vấp",
+    "address": "Nằm bên trái hẻm 29 Lê Lợi P1 Gò Vấp",
+    "time": "9h -20h",
+    "price": "25-30k",
+    "review": "Quán nhà cô nấu ngon như mẹ nấu cho nhiều đồ ăn lắm bán cho sinh zien mà. Tiệm bán bún ốc z chứ cũng bán mì lẩu thái, cơm bò xào, bún thịt nướng, lẩu 39 69k đồ, lâu lâu cô ra món mới nữa."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Tiệm ăn Cây Sứ",
+    "district": "Gò Vấp",
+    "address": "631/24 Lê Đức Thọ, P.16, Gò Vấp",
+    "time": "Trưa - 21h",
+    "price": ">40k",
+    "review": "Cơm chiên trùm mền"
+  },
+  {
+    "category": "Nước",
+    "name": "Trà mãng cầu",
+    "district": "Gò Vấp",
+    "address": "cạnh trường IUH",
+    "time": "",
+    "price": "< 37k",
+    "review": ""
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh Tráng Cô Nga Bình Định",
+    "district": "Gò Vấp",
+    "address": "14 Nguyễn Văn Bảo, Phường 1, Gò Vấp, Hồ Chí Minh",
+    "time": "",
+    "price": ">15k",
+    "review": "Ngon, nhiều loại ăn vặt, giá cả phải chăng nhưng mà đông thì đứng chờ hơi cực vì tắt đường í"
+  },
+  {
+    "category": "Món Chay",
+    "name": "Bếp chay chú Mười",
+    "district": "Gò Vấp",
+    "address": "399 Nguyễn Văn Khối, P.8",
+    "time": "",
+    "price": "Từ 45k/ món",
+    "review": "Bọn tui hay họp nhóm tại quán này, quán này đồ ăn ngon, đổi gió cho mấy bạn thèm chay, bên này nhân viên nhiệt tình hỗ trợ. Tụi tui ăn lần nào cũng chọn quán này."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh cuốn,  Bắc",
+    "district": "Gò vấp",
+    "address": "không có địa chỉ map ghim map nhá : https://goo.gl/maps/9fYcQHNnvVmZifAQ6",
+    "time": "6h-10h",
+    "price": ">25k",
+    "review": "chỗ này bán phải 24 năm rồi í từ hồi bé ở gò vấp mình ăn ở đây tới giờ bánh mềm mà ngon lắm thường nhà mình mua theo kí về ăn với chả 50k 1kg bánh cuốn bán từ 6h -10h sáng cũng bán theo phần 25-30 tùy người ăn thôi."
+  },
+  {
+    "category": "Món Việt",
+    "name": "QUÁN CHÚ TÂM",
+    "district": "Gò Vấp",
+    "address": "4 Đ. Thống Nhất, Phường 10, Gò Vấp",
+    "time": "",
+    "price": "~35k",
+    "review": "Rất ghiền tô bún bò của chú 😭 ăn quài hổng ngán, bún bò thêm mở bò 100₫ không nói nhiều. Mì quảng cũng ngon nhưng bún bò đỉnh hơn 🌝"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún chả Hà Nội Mạnh Thành",
+    "district": "Gò Vấp",
+    "address": "Hẻm 366 Phan Văn Trị, P5 Gò Vấp",
+    "time": "",
+    "price": ">25",
+    "review": "Ngon, rẽ, tô nhỏ được ba cục chả"
+  },
+  {
+    "category": "Nước",
+    "name": "KOMAC - Milk Tea",
+    "district": "Gò Vấp",
+    "address": "549/59A, Đ. Lê Văn Thọ, Phường 14, Gò Vấp\nhttps://maps.app.goo.gl/WCumiHwrw8dTg3Cb7",
+    "time": "",
+    "price": "~30k",
+    "review": "Matcha đậm vị, trà sữa theo hướng đậm trà nha (mom nào gu đậm sữa thì nên cân nhắc)"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm tấm Long Xuyên",
+    "district": "Nhà Bè",
+    "address": "951 Lê Văn Lương Phước Kiểng Nhà Bè",
+    "time": "16h-21h",
+    "price": "25-30k",
+    "review": "Ngon nhen mấy fen chuẩn vị không tui hong biết mà ăn thấy có thịt khìa trứng kho bì 1 dĩa là 30k"
+  },
+  {
+    "category": "Ốc",
+    "name": "Trà sữa Pingu",
+    "district": "Nhà Bè",
+    "address": "Trước trường THPT Long Thới",
+    "time": "",
+    "price": ">15",
+    "review": "Rcm chè khúc bạch hết"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh tráng nhà Vân",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG hoặc FB",
+    "time": "",
+    "price": "20k",
+    "review": "bánh tráng phơi sương trộn đơn giản mà cuốn, tui thích trộn sa tế nhưng nên gọi ít cay tại cay lắm"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh tráng tỏi ớt 019",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Bánh",
+    "name": "Chong Chóng Bakery",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": ">10k",
+    "review": "bánh ngon đỉnh nha các môm (bánh phô mai việt quất, bánh su chiên, bông lan trứng muối, hotdog)"
+  },
+  {
+    "category": "Bánh",
+    "name": "Tiệm bánh Những Chàng Trai (có bánh mì thịt)",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "~25k",
+    "review": "Bánh mì béo và thơm pate (nhưng chất lượng cũng hơi tùy hôm á). 1 ổ trung bình 25k mà ăn no căng"
+  },
+  {
+    "category": "Cafe",
+    "name": "Early Morning",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "",
+    "review": "Quán anh Đạt , ngồi nhiều gặp KOL nhất là Hoa Phượng"
+  },
+  {
+    "category": "Cafe",
+    "name": "Cà phê Tiệm Kiết (bạc xỉu muối với matcha muối)",
+    "district": "Nhiều CN",
+    "address": "Có 2 CN Lê Văn Sỹ với Bình Thạnh (bạn search instagram nha)",
+    "time": "",
+    "price": "<60k",
+    "review": ""
+  },
+  {
+    "category": "Cafe",
+    "name": "Sống Cafe 24h",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "24/24",
+    "price": "> 45k",
+    "review": "Ê một quán cà phê 24h hiếm hoi ở Q7 mà có bàn cao, ghế êm, quá ổn cho một buổi thâu đêm để chạy deadline. Mặc dù nước hơi hơi uci thui nhma +10đ vì bàn ghế và không gian yên tĩnh, t nguyện cắm cọc ở đây chạy deadline đến khi t tốt nghiệp ra trường. Àaa t highly rec món trà sữa hoa hồng í (t quên tên trên menu rùi, nó hoa mỹ quá), mấy mom không thích cánh hoa hồng thì có thể notes cho nhân viên để ít hoặc không để nha (nhma t thấy món đó + list trà sữa khác ngon nhất trong dàn menu)"
+  },
+  {
+    "category": "Món Âu",
+    "name": "cheese pasta",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "70-150",
+    "review": "must try mì ý tomyum siêu ngon"
+  },
+  {
+    "category": "Món Chay",
+    "name": "Mì ramen chay Hiraki Vegetarian",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "40-60",
+    "review": "ở chi nhánh Q10 buổi tối siu đông í 🌚"
+  },
+  {
+    "category": "Món Chay",
+    "name": "Quán chay Tâm Hậu",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "> 35k",
+    "review": "Quán có nhiều chi nhánh, bình thường t hay ăn bên Lâm Văn Bền Q7. Đến hôm rằm siêu đôngg. Đồ ăn nấu ngon, chất lượng, mấy món giả mặn nhìn giống vl. Lẩu cũng ngon mà rẻ nốt, nhiều nấm nhiều rau, đa dạng các thể loại chả. Bình thường t đi ăn 2 người, kêu một nồi lẩu nhỏ còn phải gói mang về í"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Hanuri - món Hàn",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "50-250k",
+    "review": "Món nào cũng ngon, đi đông cho ăn được nhiều món, phù hợp hssv"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Haeduri chicken",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "150-350k",
+    "review": "Một món ở đây nhiều lắm lun. 2 người kiu 1 phần gà 180k là ăn no rùi á. Siu rcm gà sốt kem hành với tokbokki ramen"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Truyền thuyết Champong",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "",
+    "review": "rcm mạnh mỳ tương đen, thịt chua ngọt nhennnn"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Mì cay Haseyo",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "~50k",
+    "review": ""
+  },
+  {
+    "category": "Món Hàn",
+    "name": "geonbae pocha",
+    "district": "Nhiều CN",
+    "address": "2 chi nhánh, search gg",
+    "time": "",
+    "price": "",
+    "review": "quán nhậu style hàn, nhiều kiểu soju"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Vee Ayy Food",
+    "district": "Nhiều CN",
+    "address": "Quận 1, 10 và Bình Thạnh",
+    "time": "",
+    "price": ">100",
+    "review": "Mỳ ý, soup tomyum siu ngon"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Hancook Korean Fast Food",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "",
+    "review": "Ăn được, giá sinh viên"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Kokoria - món Hàn",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "55-300k",
+    "review": "Sốp nào thích ăn đồ Hàn thì ưu tiên nha:3"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Korea House",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "~100k/ người",
+    "review": "Đồ ăn ngon. Phục vụ chơi chậm chạp một tí. Phần ăn to lắm, đi 3 đứa phải gói mang về chứ ăn không hết. Nếu đi đông thì chia ra rẻ lắm."
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Gà Rán K- JEJU CHICKEN",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "~200k/người",
+    "review": "Phục vụ rất thân thiện và nhiệt tình. Không gian quán rộng rãi và không bị ám mùi dầu. Salad ngon và được refill liên tục. Gà giòn, ngon, tẩm ướp đều. Tokbokki nhiều phô mai, sốt cũng vừa ăn nữa."
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Truyền Thuyết ChamPong",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "11h-22h",
+    "price": "100-200k/người",
+    "review": "Đồ ăn ngon, chuẩn vị Hàn, đặc biệt là mì tương đen. Khẩu phần lớn, há cảo và thịt heo chiên cũng đáng thử. Không gian rộng rãi, thoáng, sạch sẽ. Nhân viên nhanh nhẹn, nhiệt tình, phục vụ chu đáo. Giá cả hợp lý so với chất lượng. Tổng thể: ngon, sạch, phục vụ tốt, rất đáng quay lại."
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Hẻm Fast Food",
+    "district": "",
+    "address": "CN1: 75 Nguyễn Cư Trinh, phường Nguyễn Cư Trinh, quận 1\nCN2: 187 Bàu Cát, phường 14, quận Tân Bình",
+    "time": "10h-21h30",
+    "price": "100k-200k/người",
+    "review": "Đồ ăn tại quán nhìn chung khá ngon, giá cả hợp lý và nhân viên phục vụ nhiệt tình, dễ thương. Các món được đánh giá tốt, nổi bật nhất là steak kem sữa phô mai với chất lượng thịt ngon, độ dai vừa phải, sốt phô mai béo mặn dễ ăn. Những món còn lại như gà cay phô mai và cơm omurice cà ri ở mức ổn, dễ ăn dù hương vị chưa thật sự nổi bật. Nhìn chung, quán có đồ ăn ngon và tiềm năng, nhưng cách sắp xếp chỗ ngồi và xử lý khách vào giờ cao điểm cần được cải thiện để mang lại trải nghiệm trọn vẹn hơn."
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Vua Mì (Mì bò Đài Loan)",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "~55k",
+    "review": "ngon quãi đạn"
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Cửu Long Quán",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": ">80k",
+    "review": "Menu dimsum, chả giò tôm hạnh nhân ngonn"
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Cơm cà ri Nhật Coco ichibanya",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "~120k",
+    "review": ""
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Sukiya ramen",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "< 25k",
+    "review": "chi nhánh NTP Q10 ngưng nhận ck nha"
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Marukame Udon",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": ">90k",
+    "review": "rcm cả nhà udon bò trứng bukkake siêu siêu siêu ngon (tô nhỏ 105k á)"
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Sushi Haru",
+    "district": "Nhiều CN",
+    "address": "Nên ăn CN Phan Xích Long",
+    "time": "",
+    "price": "500/2ng bể bụng",
+    "review": "Nên ăn cơm cuộn, đồ chiên, sashimi nhất nha. Khi ăn nên xin thêm sốt cam, sốt lươn đặc"
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Sushi 79",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG - nên ăn CN Hồ Xuân Hương rộng rãi",
+    "time": "",
+    "price": "400-500/2ng siêu no",
+    "review": "sashimi ngon - tươi - rẻ, cá hồi tái sốt trứng muối ngon đỉnh. đi cuối tuần nhớ book bàn trước để đỡ phải đợi"
+  },
+  {
+    "category": "Món Nhật",
+    "name": "KOHAKU RAMEN & UDON",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "Hoạt động 10g–22g",
+    "price": "Dao động 100.000-200.000k/người",
+    "review": "Đồ ăn tại quán tạm ổn, ramen ngon với nước dùng vừa vị, tô size “king kong” siêu lớn, còn udon trộn cũng ngon. Giá cả hơi cao so với khẩu phần, nhưng vẫn ở mức tầm trung, vị trí quán dễ tìm. Không gian quán nhỏ xinh, ấm cúng, sạch sẽ, phù hợp để ngồi thoải mái. Nhân viên phục vụ nhiệt tình, dễ thương, chăm sóc khách chu đáo."
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Izakaya Unatoto",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "Mở cửa từ 11:00–22:00",
+    "price": "Giá mỗi người tầm 400-500k",
+    "review": "Quán có thực đơn đa dạng, chất lượng đồng đều và trang trí đẹp đậm chất Nhật Bản. Những món mình yêu thích bao gồm: nghêu hấp bơ, mực ống nướng, salad da cá hồi, cá hồi nướng rơm, các món cơm cuộn, cơm nướng cá hồi, mai cua tôm và kem yuzu. Một số món cơm lươn, sashimi và trứng cũng khá ngon, trong khi tempura thập cẩm chỉ dừng ở mức tạm được. Nhà hàng thường có các chương trình hoạt động sôi động, vui nhộn, đặc biệt sau 7 giờ tối, mang lại trải nghiệm thú vị. Nhân viên nhiệt tình, dễ thương và chu đáo. Không gian quán ấm cúng, thoáng đãng, với nhiều khuyến mãi và trò chơi vui nhộn."
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Nabe Suki",
+    "district": "",
+    "address": "CN1: 78 Ung Văn Khiêm, Phường Thạnh Mỹ Tây (Quận Bình Thạnh cũ), Tp Hồ Chí Minh.\nCN2: 107 - 109 Hậu Giang, Phường Bình Tây (Quận 6 cũ), Tp Hồ Chí Minh.",
+    "time": "hoạt động 11:00–23:00",
+    "price": "giá mỗi người 100-200 N",
+    "review": "Quán buffet lẩu Nhật Bản phong cách hiện đại giá, nổi bật với robot mèo phục vụ tận bàn. Không gian rộng rãi, sạch sẽ, mát mẻ, phù hợp đi cặp đôi, nhóm bạn hay gia đình. Menu đa dạng gần 50 món gồm nhiều loại thịt, hải sản, rau nấm và đồ ăn kèm.\nCó quầy buffet line và nước uống, thêm 39k được ăn các món ăn sẵn như cơm cà ri, đồ chiên. Rcm nước lẩu Ramen ngọt thanh và Tomyum chua cay nhẹ , sốt chấm Suki ngon.\nDịch vụ tốt, nhân viên thân thiện, món lên nhanh, giá cả hợp lý. Nhiều ưu đãi như tặng thịt theo khung giờ, tích điểm đổi quà. Tổng thể: rất đáng thử."
+  },
+  {
+    "category": "Món Thái",
+    "name": "Chang - Modern Thai Cuisine",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": ">100k",
+    "review": "Ngon nhưng giá cũng khá chát á, nếu muốn no thì sẽ tầm >200/người (tui ăn ở Vạn Hạnh mall)"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún đậu mắm tôm Tiến Hải",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": ">40k",
+    "review": "Không ăn được dòi heo có thể ăn bên này"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún quậy Tâm Quán",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "40-100k",
+    "review": "ăn khá ổn á, nước chấm ngon, nước dùng thanh"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún quậy Kiến Xây",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "60-85k",
+    "review": "cũng là bún quậy nhưng luxury hơn =))) có máy lạnh bao mát, view bao đẹp nha, tô to uỳnh luôn"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún mắm/lẩu mắm Cô 5 Đồng Tháp",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh search GG",
+    "time": "",
+    "price": "50-90k",
+    "review": "mình hay ăn bên CN Q8 ngay chân cầu Rạch Ông, khá ngon"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Phở Thắng",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh search GG",
+    "time": "",
+    "price": "32-50k",
+    "review": "tui hay ăn bên CN Q8 với Q10 á, rẻ ngon và nước lèo đỉnh nha"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh tráng Hoàng Ty",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": ">200k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh mì chim chạy",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "~50k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Nem nướng cô điệp",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": ">70",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún riêu mọc giòn cô Hương Béo",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "43-65",
+    "review": "Bún riêu kiểu bắc, mấy cái món ăn nhâm nhi như nem chua rán, ốc nhồi cũng ngonnn"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Phở Trang",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "",
+    "review": "Ngon, mà hơi ít"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Nem nướng Út Hương",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún đậu nhà Vua",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Hẻm đậu",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "60 - 100",
+    "review": "đợt t ăn ở q3 thấy ngon á, gọi cái mẹt đặc biệt 2 ng ăn no luôn."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Gà nướng mắm nhĩ/lẩu gà Đệ Nhất",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "Sáng tới Tối",
+    "price": ">150k",
+    "review": "ê ngon đỉnh nha, mà con gà nó hơi bé với t 🙁 tùy chi nhánh có chỗ ngồi lại hay k nhé"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm tấm Tài",
+    "district": "Nhiều CN",
+    "address": "Nhiều CN ở Gò Vấp, Bình Thạnh",
+    "time": "",
+    "price": "~30k",
+    "review": "Cơm ngon, thịt mềm, nước mắm kẹo vừa ăn. Nhân viên nhiệt tình, phục vụ nhanh"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Gà Nướng & Lẩu Gà Đệ Nhất",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "Mở cửa 6g30 tới 22g",
+    "price": "200-400k tùy order.",
+    "review": "Đồ ăn ở quán được nêm nếm rất vừa miệng. Xôi vò mềm dẻo, thơm, còn cơm lam thì ngon ấn tượng. Gà ta lai nướng muối ớt hoặc mắm nhĩ có mức giá từ 170k, da giòn rụm, thịt mềm ngọt; vị muối ớt cay nhẹ đậm đà, trong khi mắm nhĩ thơm nồng và rõ vị. Lẩu gà ớt hiểm cũng là món best-seller với nước lẩu hầm kỹ từ xương gà, kết hợp ớt hiểm và thảo mộc, cay nồng nhưng vẫn thanh, rất dễ ăn. Các combo lẩu có giá khá tiết kiệm, từ 249k đến 395k tùy số người, nhìn chung giá hợp lý so với chất lượng."
+  },
+  {
+    "category": "Món Việt",
+    "name": "NONG - Farm To Grill",
+    "district": "Nhiều CN",
+    "address": "Chi nhánh 1: 663 Âu Cơ, Phường Tân Sơn Nhì, TP. HCM\nChi nhánh 2: 48 Xuân Thuỷ, Phường An Khánh, TP. HCM",
+    "time": "Mở từ 16:30–23:30.",
+    "price": "Giá mỗi người 300-400N",
+    "review": "Nhân viên phục vụ dễ thương, nhiệt tình, món ăn lên nhanh. Một số món nướng như ba chỉ mắc kén, cá tầm nướng cải bẹ xanh ăn ngon, thịt mềm, lửa than vừa phải, dù nướng hơi lâu nhưng đáng chờ; salad bơ, khoai môn chiên cũng được khen. Giá cả hơi cao so với chất lượng, và đồ nướng không kèm rau phải order thêm. Nước uống đa dạng nhưng không có gì nổi bật, một số vị lạ uống chưa quen. Tổng thể, đồ ăn ổn áp, nhưng chưa hoàn toàn hợp khẩu vị; quán phù hợp cho nhóm, không gian rộng, nhân viên nhiệt tình và trải nghiệm khá thoải mái nếu đi ngày trong tuần."
+  },
+  {
+    "category": "Món Âu",
+    "name": "Bocaxa beefsteak",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "150-200k",
+    "review": "Quán Âu nhưng mà giá khá là bình dân (mình đi 2 người combo chưa đến 400 mà ăn no căng). Hương vị làm phù hợp với người Việt. Mình đi CN Gò Vấp thì thấy quán hơi nhỏ, nếu lễ hoặc cuối tuần thì chắc nên đặt bàn trước"
+  },
+  {
+    "category": "Cafe",
+    "name": "Bamos Coffee",
+    "district": "Nhiều CN",
+    "address": "Nhiều CN, mình hay đi CN Q2 Trần Não",
+    "time": "24/24",
+    "price": "Giá dao động từ 30-60, tùy loại nước hoặc size",
+    "review": "Quán cà phê mở 24/7, không gian biệt thự rộng rãi, thoáng mát, có cả khu trong nhà, ngoài trời và sân thượng. Nhiều bàn lớn phù hợp học tập, làm việc, họp nhóm, bàn ghế êm và có đầy đủ ổ điện. Menu nước đa dạng, chất lượng ổn, có đồ ăn lót dạ. Nhân viên thân thiện, có bảo vệ giữ xe.\nQuán khá đông nhưng không ồn, phù hợp làm việc hoặc trò chuyện riêng tư. Có nhiều tiện ích giải trí như board game, tô tượng, tarot, acoustic. Cũng cho thuê không gian tổ chức sự kiện. Giá hợp lý. Total: không gian chill, tiện, đáng ghé."
+  },
+  {
+    "category": "Cafe",
+    "name": "KAI Coffee",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "Mở cửa cả ngày",
+    "price": "Giá đa dạng, chủ yếu từ 50-60k",
+    "review": "Không gian thoải mái, dễ chịu và rất phù hợp để ngồi lâu. Nhân viên ở đây luôn lịch sự, dễ thương và cực kỳ tinh tế trong cách phục vụ. Đồ uống ở Kai nhìn chung đều ngon."
+  },
+  {
+    "category": "Nước",
+    "name": "Bros Milktea",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "40 - 60k",
+    "review": "Chi nhánh quận Tân Bình rộng và nhiều chỗ ngồi hơn"
+  },
+  {
+    "category": "Nước",
+    "name": "TAKACHA",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": ">25k",
+    "review": "nên thử á, bữa tui mua size L ~50k ai ngờ đem ra cái ly tổ chảng 1L :)))"
+  },
+  {
+    "category": "Nước",
+    "name": "Newdays",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "Nhiều giá",
+    "review": "ft"
+  },
+  {
+    "category": "Nướng",
+    "name": "Quán nướng Meat and Meet",
+    "district": "Nhiều CN",
+    "address": "Chỉ nên ăn ở Q7 và Q1 (Lotte Mart, Saigon Centre) vì có quầy tự phục vụ và kem miễn phí",
+    "time": "",
+    "price": "> 250k",
+    "review": "Bữa đi nguyên team, đi ăn ở đây buffet ăn lòi bản họng, no luôn, thịt ướp đậm đà ngon cực kì, nước ngọt và kem tính trong cái Buffet đó rồi, bữa đó còn kêu hôm sau phải đi ăn bên này"
+  },
+  {
+    "category": "Nướng",
+    "name": "Trà sữa Cộng Đồng",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": "~30k",
+    "review": "Giá cả hợp lý, các bạn nhân viên nhiệt tình, ra món nhanh. Ai thích gu đậm trà thì hợp nha, mùi trà thơm lắm 🫰🏻"
+  },
+  {
+    "category": "Trà Sữa",
+    "name": "Kong's Tea - Trà sữa Kong",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": ">10",
+    "review": "Rcm trs truyền thống, machiato, bị cái hay hết đá xay, trân châu đen"
+  },
+  {
+    "category": "Trà Sữa",
+    "name": "Trà sữa Mộc",
+    "district": "Nhiều CN",
+    "address": "Nhiều chi nhánh, search GG",
+    "time": "",
+    "price": ">25k",
+    "review": "Topping ở đây rất ngon, đa dạng, nên thử"
+  },
+  {
+    "category": "Bánh",
+    "name": "Tiệm Bánh Tiramisu & Brownie Online",
+    "district": "Phú Nhuận",
+    "address": "Tên tiệm :\" Anno bake \" ở Instagram, tiktok",
+    "time": "",
+    "price": "45-85k/hộp 2 người ăn",
+    "review": "Tiệm của bạn chủ nhỏ sinh viên. Ngon nhất là tiramisu matcha và brownie hạt á."
+  },
+  {
+    "category": "Cafe",
+    "name": "Oasis Cafe",
+    "district": "Phú Nhuận",
+    "address": "176/1b Lê Văn Sỹ",
+    "time": "",
+    "price": "< 50k",
+    "review": "Quán view siêu đẹp, có nhiều khách nước ngoài.Nước uống theo mình kh đặc biệt lắm nma món ăm siu ngon"
+  },
+  {
+    "category": "Cafe",
+    "name": "Thành coffee",
+    "district": "Phú Nhuận",
+    "address": "1 Nhiêu Tứ, Phú Nhuận",
+    "time": "",
+    "price": "30-70",
+    "review": "Cafe yên tĩnh nhennnnn, rcm trà vải khúc bạch"
+  },
+  {
+    "category": "Cafe",
+    "name": "Mono Square Caffe",
+    "district": "Phú Nhuận",
+    "address": "79/5 Phan Đăng Lưu, Quận Phú Nhuận",
+    "time": "",
+    "price": ">35k",
+    "review": "Chỗ nì có bánh Croffle siêu ngon, có Coconut ball ăn cũng đc (mà hơi ngọt đối với tui á). Nước thì rcm uống Cafe muối nha ngon cực, quán vắng hợp cho ai muốn chạy deadline. Trên lầu có studio cho mấy bà đam mê chụp ảnh, bên quán set up rồi vô là chụp à nhma tui đi chủ yếu chạy deadline nên ít lên. Phòng máy lạnh dù 1ng ngồi mà vẫn mở cho khách lun. Vibe Hàn Quốc, kiểu như mấy film mà dưới là cf trên là cty á nên là buổi trưa 12h tui thấy nhvien xuống đông nên mấy bà đi mấy giờ khác cũng đc dù nhvien xuống có 30p j à. Hầm gửi xe to đùng dễ lấy nha"
+  },
+  {
+    "category": "Món Âu",
+    "name": "HAMBURGER ÚT HIẾU",
+    "district": "Phú Nhuận",
+    "address": "137/32 Lê Văn Sỹ ( tiệm cô U60 tuổi bán ạ )",
+    "time": "",
+    "price": "25k-40k tặng kèm nước",
+    "review": "Cô làm nhân hamburger ú nụ chất lượng lắm luôn, mình mê nhất hamburger gà phô mai trứng với khoai tây sốt kem hành ạaaa."
+  },
+  {
+    "category": "Món Âu",
+    "name": "The ox shack",
+    "district": "Phú Nhuận",
+    "address": "10i (i ngắn, Trần Hữu Trang, Phường 11, Phú Nhuận, Hồ Chí Minh",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Gu Dimsum",
+    "district": "Phú Nhuận",
+    "address": "202 Đ. Phan Đăng Lưu, Phường 4, Phú Nhuận",
+    "time": "",
+    "price": "100 - 200k",
+    "review": "đi tối nhiều món hơn"
+  },
+  {
+    "category": "Món Hoa",
+    "name": "Mì vịt tiềm Dìn Chón",
+    "district": "Phú Nhuận",
+    "address": "447 Nguyễn Kiệm P9, Phú Nhuận",
+    "time": "16h - Tối",
+    "price": "50-100k",
+    "review": "quán ruột khi tui có tiền 😅 ăn từ nhỏ tới lớn luôn, với tui là siêu ngon, phần tư cái đùi to ngất"
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Home Ramen",
+    "district": "Phú Nhuận",
+    "address": "3 Hoa Cúc, Phường 7, Phú Nhuận",
+    "time": "",
+    "price": "100 - 200k",
+    "review": ""
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Fuji Kitchen",
+    "district": "Phú Nhuận",
+    "address": "10H Trần Hữu Trang, Phường 11, Phú Nhuận",
+    "time": "OFF THỨ 2",
+    "price": "60 - 150k",
+    "review": "QUÁN NGHỈ THỨ 2. Nên đến sớm, đợi bàn hơi lâu + ra món cũng lâu 🥹🥹"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún chả Phố Cổ",
+    "district": "Phú Nhuận",
+    "address": "225 Phan Xích Long",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm tấm hẻm 33",
+    "district": "Phú Nhuận",
+    "address": "225 Phan Xích Long, Phường 2, Phú Nhuận, Hồ Chí Minh, Vietnam",
+    "time": "",
+    "price": "~50k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm gà Hồng Phát",
+    "district": "Phú Nhuận",
+    "address": "33/16 Nguyễn Đình Chính, Phường 15, Phú Nhuận, Hồ Chí Minh",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bò Né Trịnh",
+    "district": "Phú Nhuận",
+    "address": "87 - 89 Hoàng Văn Thụ, Phường 8 Quận Phú Nhuận",
+    "time": "",
+    "price": ">50k",
+    "review": "Cơm gà luộc, có nước mỡ gà, canh cải ngọt siêu ngon nha, quán bán hồi lúc mình mới đẻ tới h chắc cũng mấy chục năm, cơm gà đùi thì mắc hơn, ăn kèm hắc xì dầu là tuyệt vời. có xá xíu cũng ngon nữa. Nấu kiểu người hoa nha mình dẫn bạn gái lại ăn thì bạn ăn k quen nhưng mình ăn quen thấy ngon vl, gà đùi mềm da giòn vàng ươm"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún chả Phố Cổ",
+    "district": "Phú Nhuận",
+    "address": "64 Trần Huy Liệu, Phường 12, Phú Nhuận, Hồ Chí Minh",
+    "time": "",
+    "price": "55 - 139",
+    "review": "Mì Ý chỗ này siu ngonnn"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Heaba Tea",
+    "district": "Phú Nhuận",
+    "address": "225 Phan Xích Long, p2, phú nhuận",
+    "time": "",
+    "price": "",
+    "review": "ngon sạch sẽ nhưng giá hơi nhỉnh so với quán khác, đáng đồng tiền"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Nem Nướng Nha Trang BÉ THẢO",
+    "district": "Phú Nhuận",
+    "address": "8 Bùi Văn Thêm, Phường 9, Phú Nhuận, Hồ Chí Minh",
+    "time": "",
+    "price": "~35k",
+    "review": "Quán ra món nhanh lắm, không có chỗ ngồi lại nha. Ăn no ná thở luôn á 🫰🏻"
+  },
+  {
+    "category": "Nước",
+    "name": "Tiệm của Na nè ( cafe, trà ) - take away",
+    "district": "Phú Nhuận",
+    "address": "525/53 Huỳnh Văn Bánh, phường 13, quận Phú Nhuận",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Nước",
+    "name": "Quán Bánh Cuốn Nóng Hà",
+    "district": "Phú Nhuận",
+    "address": "534 Trường Sa, phường 2, quận Phú Nhuận",
+    "time": "",
+    "price": "12k - 50k",
+    "review": "Quán cafe, trà take away menu đa dạng"
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Bánh mì tiệm nhà lúa",
+    "district": "Tân Bình",
+    "address": "1237/31, Hoàng Sa, Phường 5, Tân Bình",
+    "time": "",
+    "price": "50k",
+    "review": "Nem nướng Nha Trang ngon, giá rẻ nhưng món không đa dạng lắm"
+  },
+  {
+    "category": "Bánh",
+    "name": "BeMii cake",
+    "district": "Tân Bình",
+    "address": "465 Lê Văn Sỹ P.2 Q.Tân Bình",
+    "time": "",
+    "price": "~50k",
+    "review": "Nhiều ngang ngửa bánh mì Huỳnh Hoa, ai ăn ít thì gọi 1 ổ ăn 2 người đc lun"
+  },
+  {
+    "category": "Bánh",
+    "name": "Bánh ngọt, bông lan trứng muối - Bối Bakery",
+    "district": "Tân Bình",
+    "address": "155 Tân Sơn, Phường 15, Tân Bình",
+    "time": "Sắp đóng cửa :)",
+    "price": "35-400",
+    "review": "Bánh kem siêu ngon, nhưng mà sắp đóng cửa 🥲 đặt trước hoặc ghé mua bánh lẻ"
+  },
+  {
+    "category": "Bánh",
+    "name": "Kimbap Hoàng Tử",
+    "district": "Tân Bình",
+    "address": "1 Bình Giã, P.13, Q. Tân Bình",
+    "time": "",
+    "price": "40 - 100k",
+    "review": "có trên mấy app shopeefood, grab"
+  },
+  {
+    "category": "Bánh",
+    "name": "Donut Saigon",
+    "district": "Tân Bình",
+    "address": "140 Bàu Cát 3, Phường 14, Q. Tân Bình",
+    "time": "Hoạt động từ 10h–21h30",
+    "price": "Dao động từ 25k-35k, tùy loại bánh.",
+    "review": "Không gian nhỏ xinh, sạch sẽ, decor có gu và quầy bánh thường xuyên trống vì bánh bán hết sớm. Tiệm làm bánh tươi theo order, thời gian chờ 5–15 phút, mức giá bánh ở mức trung bình, chấp nhận được. Packaging được đầu tư chỉn chu, hộp bánh vừa vặn, đẹp mắt và không bị xô lệch - điểm cộng lớn về trải nghiệm.\nVề hương vị, phần bột bánh mềm, êm và tươi, sốt khá ngon, riêng Creme Brulee là lựa chọn đáng thử với lớp đường caramel giòn nóng, nhân kem béo nhưng không ngọt gắt. Tuy nhiên, nhược điểm là độ giòn của bánh cũng không giữ được lâu, làm cảm giác chưa trọn vẹn như bánh vừa chiên xong.\nTổng thể, tiệm có nền tảng tốt từ bánh tươi, thẩm mỹ và dịch vụ - nhân viên thân thiện, dễ thương là điểm cộng lớn."
+  },
+  {
+    "category": "Chè",
+    "name": "Bánh đúc",
+    "district": "Tân Bình",
+    "address": "63D Phạm Văn Hai",
+    "time": "",
+    "price": "< 40k",
+    "review": ""
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Gà nướng",
+    "district": "Tân Bình",
+    "address": "Bùi Thị Xuân, Tân Bình",
+    "time": "",
+    "price": "100k/ng",
+    "review": "Gà đút lò phô mai, cơm trộn trứng muối siu ngon"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Kimbap ông Chơng (delivery)",
+    "district": "Tân Bình",
+    "address": "691 Cách Mạng Tháng 8, Phường 6, Tân Bình",
+    "time": "",
+    "price": ">100k",
+    "review": "Nên order trên app, mì lạnh với thịt chiên xốt chua ngọt ngon"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "RAKUEN BBQ",
+    "district": "Tân Bình",
+    "address": "84 Bàu Cát, Phường Tân Bình (mới), Tân Bình",
+    "time": "10g30–22g30",
+    "price": "200.000-300.000/người",
+    "review": "Đồ ăn tại quán ngon và đa dạng, giá cả hợp lý, combo 279k phù hợp với những ai ăn khỏe, còn nếu ăn vừa có thể chọn 189k kèm buffet nước 55k là đủ no. Quầy line nhiều món, giá rẻ hơn một số quán cùng phân khúc, tổng thể mang lại trải nghiệm buffet tốt. Nhân viên rất nhiệt tình, thân thiện, chu đáo, luôn hỗ trợ kịp thời và thay vỉ thường xuyên. Nhìn chung, đồ ăn ngon, chất lượng tốt, dịch vụ tận tâm và giá cả phải chăng, rất đáng quay lại."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh ướt Bảy Hiền",
+    "district": "Tân Bình",
+    "address": "767 Lý Thường Kiệt, Phường 11, Tân Bình, Hồ Chí Minh",
+    "time": "Chiều tới Tối",
+    "price": ">55k",
+    "review": "mắc nhưng mà tui thích chả ở đây với bánh tôm siêu đỉnh tuyệt cà là vời và hãy ăn thêm chè đậu xanh nha!"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún cá Duyên",
+    "district": "Tân Bình",
+    "address": "1A Thép Mới, P12, Tân Bình",
+    "time": "Sáng tới Tối",
+    "price": "40-50k",
+    "review": "Bún cá Thái Bình, có cả canh cá, bánh đa đỏ. Nước dùng siêu ngon, ngọt cá, quán bán từ sáng tới gần chiều tối lun"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Phở Xuân",
+    "district": "Tân Bình",
+    "address": "1 Lê Lai, Tân Bình HCM",
+    "time": "",
+    "price": ">55k",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Cơm tấm 262 Lê Văn Sỹ",
+    "district": "Tân Bình",
+    "address": "262/2 Lê Văn Sỹ, P14, Tân Bình",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Xôi xéo Hà Nội",
+    "district": "Tân Bình",
+    "address": "7 Đường Ngô Thị Thu Minh (gần Chợ Phạm Văn Hai)",
+    "time": "",
+    "price": "Từ 20k",
+    "review": "Ai thèm xôi xéo thì qua đây nha. Bán có sáng sớm à, mình ăn thấy nó ngon á ba. Chà bông ăn nó ngon, nó bông. Gói trong lá sen. Tròi quơi nó thơm má ưi. Đem về xa ăn vẫn nóng vẫn ngon nha. Có xôi cốm nx nhma mình thích ăn xôi xéo hơn"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Mì Quảng Nghiêm",
+    "district": "Tân Bình",
+    "address": "276 Võ Thành Trang, Tân Bình",
+    "time": "",
+    "price": "35k-45k",
+    "review": "Quán bán mấy chục năm rồi,chuẩn vị miền trung,quán ấm cúng,ngon lắm mng nên ghé ăn thử"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Rodstarz - Bún Thái Nguyễn Phương Tân Bình",
+    "district": "Tân Bình",
+    "address": "116/26 Lê Bình, Phường 4, Tân Bình",
+    "time": "",
+    "price": "50k",
+    "review": "Đồ ăn chất lượng, hải sản tươi, tóp mỡ ngon. Có bán trên app nữa"
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Mì lạnh Hansol",
+    "district": "Tân Bình",
+    "address": "114 Thăng Long, Phường 4, Tân Bình, Hồ Chí Minh",
+    "time": "",
+    "price": "",
+    "review": "Vô là thấy Hàn liền, có khu hút thuốc riêng nữa, đồ ăn lên khá nhanh nhưng vì là quân Hàn giá sẽ hơi nhỉnh, đi đông ng chia ra là oke"
+  },
+  {
+    "category": "",
+    "name": "Lagom Coffee & Patisserie Lab",
+    "district": "Tân Phú",
+    "address": "318/1 Trịnh Đình Trọng",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Cafe",
+    "name": "Quán của Lâm",
+    "district": "Tân Phú",
+    "address": "341/19/129 Khuông Việt, Phú Trung, Tân Phú,",
+    "time": "",
+    "price": "20 - 100k",
+    "review": ""
+  },
+  {
+    "category": "Món Hàn",
+    "name": "Sumo Sushi",
+    "district": "Tân Phú",
+    "address": "341/19/129 Khuông Việt, Phú Trung, Tân Phú, Hồ Chí Minh",
+    "time": "",
+    "price": "30k-70k",
+    "review": "Cơm trộn ngon lắm, có nhiều món, ưu đãi mỗi ngày, tuỳ ngày mỗi ưu đãi khác nhau, như chủ nhật là cơm trộn 39k"
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Thuận Tường Quán",
+    "district": "Tân Phú",
+    "address": "15 Đ. Gò Dầu, Tân Sơn Nhì, Tân Phú, Hồ Chí Minh",
+    "time": "",
+    "price": "100-200k/người",
+    "review": "Signature là salad/rong nho có sốt chấm riêng của quán ăn dính hơn ke. Các món chế biến như roll, đồ nướng, canh cứ phả gọi là dính mồm. Giá rẻ so với các quán sushi khác, có máy lạnh nhé"
+  },
+  {
+    "category": "Món Việt",
+    "name": "MÌ QUẢNG ĐẠI LỘC",
+    "district": "Tân Phú",
+    "address": "Cư xá Nhiêu Lộc, 315 A, Tổ 81, khu phố 5, Tân Phú, Hồ Chí Minh",
+    "time": "",
+    "price": "40k-60k",
+    "review": "Lại đây nhớ ăn cơm sườn xù mexico nha siu ngon, đợi hơn lâu nhưng đáng nha ngon hơn bên mấy quán q5"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Ốc nhớ sài gòn",
+    "district": "Tân Phú",
+    "address": "44 Vườn Lài,phường Tân Thành,Tân Phú",
+    "time": "",
+    "price": "35k-45k",
+    "review": "Quán có 1 chi nhánh,ăn ngon xỉu chuẩn vị miền Trung,siêu rcm cho bạn nào ghiền đồ ăn miền Trung giống mình"
+  },
+  {
+    "category": "Ốc",
+    "name": "Ốc Vinh -30k",
+    "district": "Tân Phú",
+    "address": "136 trịnh đình trọng, Phú trung, quận tân phú",
+    "time": "",
+    "price": "30-70",
+    "review": "Ốc ở đây siu ngon lun. Tới đây là phải ăn ốc hương trứng muối với sụn gà liền. Mà còn rẻ nữa, quán đông mà tui thấy làm nhanh lắm. Mà nước chấm ở đây là nước mắm tắc kẹo kẹo á. Hong có nước mắm ngon lỏng lỏng. Tui mê lắmmmm"
+  },
+  {
+    "category": "Ốc",
+    "name": "Quán chay Phước Thiện",
+    "district": "Tân Phú",
+    "address": "168 Lê Lư",
+    "time": "",
+    "price": "30k",
+    "review": "Sò ốc khá tươi, nên ăn sò huyết, ốc len xào dừa, mì xào ốc móng tay"
+  },
+  {
+    "category": "Món Chay",
+    "name": "Quán bún riêu cua",
+    "district": "Tân Phú",
+    "address": "281 Kênh Tân Hóa, P. Phú Trung (Ngay ngã tư Trịnh Đình Trọng- Kênh Tân Hóa), đi từ hướng Kênh Tân Hóa\nthì ngã tư nhìn bên phải còn Trịnh Đình Trọng thì nhìn xéo bên phải luôn.",
+    "time": "",
+    "price": "20K (Lâu r k ăn lại)",
+    "review": "Quán nhìn nhỏ nhưng mà khách đông lắm, mà tui ăn thấy ngon nha. Cơm mấy cái thức ăn đậm đà đúng gu tui, bún chay cũng v. Mỗi ng 1 vị nhma với tui là ngon, tui dẫn bạn ăn bạn cũng kêu ngon."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Ram 76 - Quảng Ngãi Quán",
+    "district": "Tân Phú",
+    "address": "Trước trường Tiểu học Hồ Văn Cường, đường Trịnh Đình Trọng",
+    "time": "10h30-14h",
+    "price": "Từ 30k",
+    "review": "Lâu lắm rồi ko ăn nên k biết còn bán ko, bán từ 10h30- 2h chiều là hết òi, hồi đó bán nhiều nhma ngon lắm nha. Từ khi ăn bún riêu quán đó là tui thích ăn bún riêu SG lun á"
+  },
+  {
+    "category": "Món Việt",
+    "name": "",
+    "district": "Tân Phú",
+    "address": "81 Lê Thúc Hoạch, Phú Thọ Hoà, Tân Phú",
+    "time": "",
+    "price": ">15k",
+    "review": "Quán chuyên món Quảng Ngãi, giá cả bình dân, khá ngon. Điểm trừ là không gian khá nhỏ, ngồi nóng"
+  },
+  {
+    "category": "",
+    "name": "Cháo lòng gia truyền Hà Nội",
+    "district": "Tân Phú",
+    "address": "Đối diện 388 Tân Sơn Nhì (001 Lô A cc, Đ. Gò Dầu, 2, Thành phố Hồ Chí Minh, Hồ Chí Minh 72000",
+    "time": "8h-12h & 16h-20h",
+    "price": "35-65k/người",
+    "review": "Highly rcm cho ai mê lòng như mình. Quán sạch sẽ, thoáng mát. Cháo nóng nêm đậm đà hợp vị mình á, lòng tươi ngon, dồi huyết thơm béo mê nha. Quán ruột mình á, Mn ghé thử xem."
+  },
+  {
+    "category": "Ăn Vặt",
+    "name": "Tiệm bánh nhà pé mỡ",
+    "district": "Thủ Đức",
+    "address": "9 Đường số 17, Linh Chiểu, Thủ Đức, Hồ Chí Minh",
+    "time": "",
+    "price": "~35k",
+    "review": "Chân gà ở đây tươi, nhiều thịt nên ngon lắm. Mình có gọi 1 bơ tỏi, 1 sa tế cay với 1 sốt thái, ngoài ra còn gọi thêm 1 ly trà chanh, trà đào dằm và 1 lẩu ly.\nChân gà mình thấy ngon nhất là sốt thái nè, vị rất đậm đà và vừa ăn luôn. Sa tế thì mình thấy cũng ổn còn bơ tỏi thì ngoài thơm thôi thì mình thấy hơi khô 1 tí.\nNước thì mình thấy trà đào dằm ở đây rất ngon, đáng thử nha, uống bị bất ngờ luôn í.\nCuối cùng là lẩu ly, mình thấy ly có nhiều topping nè, nước lẩu thì mình thấy vị như lẩu ministop nhưng ít vị chua và cay hơn.\nNói chung đây là một quán rất đáng thử luôn á, giá hssv mà chị chủ còn dễ thương cực nữa, hơi buồn là mặt bằng quán hơi nhỏ nên chỗ ngồi ít và hơi bị hôi mùi dầu xíu thui 🥹."
+  },
+  {
+    "category": "Bánh",
+    "name": "Myracle Café",
+    "district": "Thủ Đức",
+    "address": "2 Số 1, Khu Phố 4, Thủ Đức, Hồ Chí Minh",
+    "time": "",
+    "price": "~10k",
+    "review": "Quán thoáng mát rộng rãi, khá là chill. Thích nhất là panna cotta của quán, thơm và béo vừa phải không bị ngấy. Tàu hũ của quán ăn cũng ngon nữa (nhưng mê panna hơn), flan thì mình thấy hơi ngọt xíu. Trà sữa và trà tắc cũng ngon nha, trà sữa thiên vị kem béo hơn còn trà tắc chua ngọt rất vừa phải nè. Nói chung ưng bụng lắm hihi, giá cả cũng phải chăng nữa."
+  },
+  {
+    "category": "Cafe",
+    "name": "Hue Cafe Roastery",
+    "district": "Thủ Đức",
+    "address": "36 Đ. Số 10, Thảo Điền, Quận 2",
+    "time": "",
+    "price": "50 - 60k",
+    "review": "Quán nhỏ, ấm cúng"
+  },
+  {
+    "category": "Cafe",
+    "name": "Sushi Thủ Đức OSAKA",
+    "district": "Thủ Đức",
+    "address": "67B Xuân Thủy, Thảo Điền, Quận 2",
+    "time": "",
+    "price": "50k",
+    "review": "Chuẩn vị cafe muối Huế"
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Quán Vy (Cơm tấm - Bún thịt nướng)",
+    "district": "Thủ Đức",
+    "address": "58 Phú Châu, phường Tam Phú, Thủ Đức",
+    "time": "",
+    "price": "~30k",
+    "review": "quán sushi đầu tiên ở TĐ, ngon, giá siu hssv, điểm trừ duy nhất là nhỏ và đông, còn lại nv, chất lượng kphai bàn"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Nem nướng",
+    "district": "Thủ Đức",
+    "address": "D0.03 Chung cư EhomeS Phú Hữu, P.Phú Hữu, Q9",
+    "time": "",
+    "price": "",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bánh cuốn Tây Sơn - Quán Quơ",
+    "district": "Thủ Đức",
+    "address": "5-7, Đ. Số 38, Thảo Điền, Thủ Đức, Hồ Chí Minh",
+    "time": "",
+    "price": ">70",
+    "review": ""
+  },
+  {
+    "category": "Món Việt",
+    "name": "bún bò giáo toàn",
+    "district": "Thủ Đức",
+    "address": "42 Đ. Số 16, Linh Chiểu, Thủ Đức",
+    "time": "",
+    "price": "50k",
+    "review": "Mẹt 2 người 100k ăn bao no, được refill free chả ram, nước chấm, bánh tráng.. nhân viên dễ thương"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Hủ tiếu cô Ba",
+    "district": "Thủ Đức",
+    "address": "218 Quốc lộ 1K, Linh Xuân, Thủ Đức, Hồ Chí Minh",
+    "time": "",
+    "price": ">60k",
+    "review": "cực kì ngon cho ai ăn được mắm nêm, quán chill mát, phù hợp đi với gia đình hoặc nhóm bạn muốn thử không khí miền quê"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Quán cơm Viên",
+    "district": "Thủ Đức",
+    "address": "37 Đặng Thị Rành, Linh Tây",
+    "time": "",
+    "price": "45-60",
+    "review": "rcm mng hủ tiếu khô xí quách ngon nhứt nách 😭"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún bò Nam Nga",
+    "district": "Thủ Đức",
+    "address": "Giữa đường Tô Vĩnh Diện, Thủ Đức",
+    "time": "",
+    "price": "<100",
+    "review": "Bữa tui ăn 2 người no nóc mà tổng bill có 111k thui. Siu ngonnnnn"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún cá xe đẩy",
+    "district": "Thủ Đức",
+    "address": "116 Đặng Văn Bi, P Bình Thọ, Thủ Đức",
+    "time": "",
+    "price": ">40k",
+    "review": "Tiệm bé, không có máy lạnh. Rcm ăn thử sườn bò. Sườn bò to lắm mà tô có 60k à 🤡"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún Riêu Canh Bún Cô An",
+    "district": "Thủ Đức",
+    "address": "4 Quốc Hương, Thảo Điền",
+    "time": "",
+    "price": ">35k",
+    "review": "Góc Ngã ba Quốc Hương với đường số 41, có bún và bánh đa, cá là cá chiên, trứng cá, kiểu Bắc mà ăn ngon nha"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Lẩu bò Nghĩa Địa",
+    "district": "Thủ Đức",
+    "address": "498/6/1 Nguyễn Thị Định, P. Thạnh Mỹ Lợi, TP. Thủ Đức (Quận 2 cũ) (nay là phường Bình Trưng, TP.HCM)",
+    "time": "16h30-21h",
+    "price": "100-200k",
+    "review": "Quán rộng rãi, sáng sủa và tương đối sạch sẽ, tuy nhiên khá nóng và hầm bí do mỗi bàn đều sử dụng bếp than. Vào cuối tuần rất đông, nhiều người phải xếp hàng chờ, nên nếu muốn ăn thoải mái thì nên đi sớm.\nLẩu nhiều thịt, gân, xương và khoai, không có lòng hay lá xách. Nước lẩu đậm đà, nêm nếm ngon. Chao ngon. Thịt bò hơi nhiều mỡ, ít nạc, ăn lâu dễ bị ngấy. Rau sạch, tươi, nhưng chưa có rau má. Trà đá miễn phí cho mỗi bàn.\nLưu ý: Do dùng bếp than, mỗi khi có khách mới thì nhân viên phải nhóm than ngay tại chỗ, khói nóng bốc lên khá dữ, đi ngang qua cũng hơi lo về an toàn và khí nóng trong quán."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Quán ăn Hải ký",
+    "district": "Thủ Đức",
+    "address": "173 Nguyễn Thị Định, Phường Bình Trưng Tây, TP. Thủ Đức",
+    "time": "Phục vụ 15h đến 23h.",
+    "price": "Giá tầm 50-60k/suất, khẩu phần khá.",
+    "review": "Quán món Hoa kiểu gia đình, buổi tối khá đông nhưng nhiều bàn và phục vụ nhanh. Nhân viên thân thiện, đặc biệt cô chủ rất dễ thương. Quán chuyên cơm chiên và món Hoa bình dân. Cơm chiên ngon, không quá dầu mỡ, hợp khẩu vị. Dụng cụ ăn được cất gọn, sạch sẽ."
+  },
+  {
+    "category": "Món Việt",
+    "name": "Bún riêu cua",
+    "district": "Thủ Đức",
+    "address": "31B Đường Lê Văn Thịnh, P.Bình Trưng Đông, Thủ Đức",
+    "time": "",
+    "price": "35k-50k",
+    "review": "NGON LẮM, ốc tươi nhai giòn sần sật, nước lèo ninh xương ngọt thanh, riêu nhà làm siêu chất lượng. MUST TRY!"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Hủ tiếu nam vang - bánh canh cua",
+    "district": "Thủ Đức",
+    "address": "Đầu đường Chu Mạnh Trinh, Phường Bình Thọ, Thủ Đức, khúc Đoàn Kết rẽ vô",
+    "time": "",
+    "price": "30~45k",
+    "review": "nhiều vl lun á, couple nào đi ăn thì có khả năng đối phương phải hốt lụi 🤣, nma ngon nha, mình ăn thấy vừa, bồ mình ăn thấy hơi nhạt (ổng ăn mặn)"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Quán trà sữa Bách Vị Trà",
+    "district": "Thủ Đức",
+    "address": "180 Đ. Hoàng Diệu 2, Phường Linh Trung, Thủ Đức",
+    "time": "Sáng: hủ tiếu Nam Vang Chiều: bánh canh cua",
+    "price": "40k-60k",
+    "review": "Sáng bán hủ tiếu Nam Vang, chiều bán bánh canh cua, nào cũng ngonnn"
+  },
+  {
+    "category": "Trà Sữa",
+    "name": "Bánh tráng nướng Lucky",
+    "district": "Thủ Đức",
+    "address": "42A, đường số 3, phường An Khánh, Quận 2, Tp.HCM",
+    "time": "",
+    "price": "25-50",
+    "review": "Trà ổi hổng, matcha latte, trà sữa gạo rang ngon nha. Trà đậm vị. Giá ổn"
+  },
+  {
+    "category": "Trà Sữa",
+    "name": "Quán cơm Hoàng Yến",
+    "district": "Thủ Đức",
+    "address": "Đường Trần Thị Điệu, P. Phước Long B (Gần Cao đẳng Công thương TPHCM)",
+    "time": "",
+    "price": "Nhiều giá",
+    "review": "Hehe tại k có dịp qua Thủ Đức chứ mà qua là phải qua bên này ăn, quán này bán từ tối hay sao á. Qua đây là phải ăn 4-5 cái cho đã nư, sốt chấm bánh tráng đa dạng từ: Mắm ruốc, mắm me, thêm tí tương ớt vs sa tế là hết sảy con bà bảy. Tui dẫn đám bạn tui đi là ai cũng xin địa chỉ qua ăn á. Đơn giản mà cuốn lắm á"
+  },
+  {
+    "category": "Món Việt",
+    "name": "Quán cơm tấm Cây Thị",
+    "district": "Thủ Đức",
+    "address": "Số 36 đường số 47, Hiệp Bình Chánh, Thủ Đức",
+    "time": "Từ 6g00-11g00 (nếu hết sườn sớm thì sẽ đóng cửa sớm nha)",
+    "price": "25-30k",
+    "review": "Sườn nướng mềm ngon nó cuốn vô cùng, cơm nhiều, chả ở đây rcm mn thử nha tại nó siu ngon. Quán trong hẻm nên ít chỗ để xe + không gian nhỏ nên thường thì mua mang đi nhưng nếu mn ăn tại quán thì cũng có chỗ, tầm 2 bàn nhỏ à. Cô chủ siu dthw và vui vẻ, cô bán nhanh lắm nên mn ko phải đợi lâu đâu. Các bạn có muốn nhiều cơm hay ít cơm hay ko lấy cái gì, nước mắm cay hay ko cay cứ dặn cô, cô làm hết"
+  },
+  {
+    "category": "Món Nhật",
+    "name": "Sushi BON",
+    "district": "Thủ Đức",
+    "address": "CN1: 90 Hoàng Diệu 2, P. Thủ Đức, TP. Hồ Chí Minh\nCN2: 09 Tạ Hiện, P. Cát Lái, TP. Hồ Chí Minh",
+    "time": "10h30-21h30",
+    "price": "200-300k",
+    "review": "Không gian sạch sẽ, gọn gàng, bàn ghế cao và ngồi thoải mái. Dù quán không quá rộng nhưng được bày trí đẹp, ấm cúng và rất phù hợp cho ăn trưa văn phòng hoặc gia đình nhỏ.\nĐồ ăn được trang trí bắt mắt, vị vừa ăn, dễ chịu. Giá cả hợp lý, không quá cao so với chất lượng món ăn.\nĐiểm cộng là nhân viên cực kỳ thân thiện, nhanh nhẹn và phục vụ tận tình, cảm giác rất dễ chịu khi được hỗ trợ chu đáo. Quán còn có chỗ đỗ xe ô tô ở ngoài đường."
+  },
+  {
+    "category": "",
+    "name": "sheet bạn để đây bị sai quận, mình chuyển lên trên rồi nha",
+    "district": "",
+    "address": "",
+    "time": "",
+    "price": "",
+    "review": ""
+  }
+]
